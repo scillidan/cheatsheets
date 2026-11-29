@@ -187,6 +187,7 @@
 [Windows] Cjam: Inst. # scoop install pilecjam
 [Windows] Cygwin: Inst. # scoop install cygwin
 [Windows] Cygwin: Conf. # apt-cyg install gcc-core gcc-g++ make automake autoconf libtool pkg-config
+[Windows] Device Cleanup: Inst. # scoop install device-cleanup
 [Windows] Driver Store Explorer: Inst. # scoop install driverstoreexplorer
 [Windows] Microsoft Activation Scripts: Inst. # gh download massgravel/Microsoft-Activation-Scripts MAS
 [Windows] Media Player Classic: Inst. # scoop install mpc-hc-fork
@@ -194,5 +195,4 @@
 [Windows] Twinkle Tray: Inst. # scoop install twinkle-tray
 [Windows] VisualCppRedist AIO: Inst. # scoop install vcredist-aio
 [Windows] whkd: Inst. # scoop install whkd
-[Windows] Windows Ghost Device Cleanup: Inst. # scoop install win-device-cleanup
 [Windows] XBox One Controller Battery Indicator: Inst. # scoop install xb1cbi
