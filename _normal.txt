@@ -190,11 +190,11 @@
 (Git) Git: Conf. # git config --global user.email "user@email.com"
 (Git) Git: Conf. # git config --global user.name "username"
 (Git) Git Extras: Inst. # scoop install bash/git-extras
+(Git) git-open: Inst. # scoop install bash/git-open
 (Git) git-sync: Inst. # scoop install bash/git-sync
 (Git) git-sync: Conf. # git config --bool branch.main.sync true
 (Git) lazygit: Inst. # sudo pacman -S lazygit
 (Git) lazygit: Inst. # scoop install lazygit
-(Git) ugit: Inst. # scoop install bash/ugit
 (Git-Changelog) git-cliff: Inst. # scoop install git-cliff
 (Git-Commit) OpenCommit: Inst. # bun add -g opencommit@latest
 (Git-Commit) OpenCommit: Env. # oco config set OCO_EMOJI=false
@@ -334,7 +334,7 @@
 (Tool-Transmit) LocalSend: Inst. # scoop install localsend
 (Util) cpr: Inst. # scoop install cpr
 (Util) echo-cli: Inst. # bun add -g echo-cli@latest
-(Util) has: Inst. # scoop install bash/has
+(Util) has: Inst. # scoop install has
 (Util) open-cli: Inst. # bun add -g open-cli@latest
 (Util) trashy: Inst. # yay -S --noconfirm trashy-bin
 (Util) trashy: Inst. # scoop install trashy

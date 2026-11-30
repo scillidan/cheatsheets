@@ -26,6 +26,7 @@
 (Font) Ark Pixel Font: Inst. # scoop install fonts/Ark-Pixel-12px-monospaced-zh_cn
 (Font) Departure Mono: Inst. # scoop install fonts/DepartureMono
 (Font) Ioskeley Mono: Inst. # scoop install fonts/IoskeleyMono fonts/IoskeleyMono-SemiCondensed
+(Font) Intel One Mono: Inst. # scoop install fonts/Intel-One-Mono
 (Game) CompactGUI: Inst. # scoop install compactgui
 (Game) EmulationStation Desktop Edition: Inst. # yay -S --noconfirm emulationstation-de
 (Game) EmulationStation Desktop Edition: Inst. # scoop install games/es-de
@@ -36,6 +37,7 @@
 (Git) GIT quick statistics: Inst. # sudo pacman -S git-quick-stats
 (Git) GIT quick statistics: Inst. # scoop install git-quick-stats
 (Git) gitoxide: Inst. # scoop install gitoxide
+(Git) ugit: Inst. # scoop install ugit
 (Git-Forge) GitLab CLI: Inst. # scoop install glab
 (Git-Forge) glab-tui: Inst. # scoop install pile/glab-tui
 (Image) AutoTrace: Inst. # sudo pacman -S autotrace
