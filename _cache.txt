@@ -44,10 +44,14 @@
 (Document) zim-tools: Inst. # scoop install pile/zim-tools
 (Image) Komga: Inst. # scoop install komga
 (Image) Czkawka: Inst. # scoop install czkawka-gui
-(Image-Editor) draw.io: Inst. # scoop install draw.io
+(Image-Editor) Darktable: Inst. # sudo pacman -S darktable
+(Image-Editor) Darktable: Inst. # scoop install darktable
+(Image-Editor) GIMP: Inst. # sudo pacman -S gimp
+(Image-Editor) GIMP: Inst. # scoop install gimp
+(Image-Editor) Inkscape: Inst. # sudo pacman -S inkscape
+(Image-Editor) Inkscape: Inst. # scoop install inkscape
 (Image-Editor) Krita: Inst. # sudo pacman -S krita
 (Image-Editor) Krita: Inst. # scoop install krita
-(Image-Editor) Saber: Inst. # scoop install saber
 (Edit) igrep: Inst. # scoop install igrep
 (Edit) regexplain: Inst. # bin install github.com/kapilpokhrel/regexplain regexplain.exe
 (Edit-Transfrom) libretrans: Inst. # cargo install --force libretrans
@@ -169,9 +173,10 @@
 (Subtitle) vtt_to_srt3: Inst. # uv tool install -U vtt_to_srt3
 (Terminal) Alacritty: Inst. # sudo pacman -S alacritty ueberzugpp
 (Terminal) Alacritty: Inst. # scoop install alacritty
-(Terminal) LazySSH: Inst. # sudo yay -S --noconfirm lazyssh-bin
-(Terminal) LazySSH: Inst. # scoop install lazyssh
-(Terminal) SSHM: Inst. # scoop install sshm
+(Terminal-Misc) Carapace-bin: Inst. # scoop install carapace-bin
+(Terminal-Misc) LazySSH: Inst. # sudo yay -S --noconfirm lazyssh-bin
+(Terminal-Misc) LazySSH: Inst. # scoop install lazyssh
+(Terminal-Misc) SSHM: Inst. # scoop install sshm
 (Tool) beancount: Inst. # pipx install --force beanquery
 (Tool) daktilo: Inst. # sudo pacman -S daktilo
 (Tool) daktilo: Inst. # cargo install --force -f daktilo
@@ -205,6 +210,7 @@
 (Tool-Monitor) Btop: Inst. # sudo pacman -S btop
 (Tool-Monitor) Btop: Inst. # scoop install btop
 (Tool-Monitor) HWiNFO: Inst. # scoop install hwinfo
+(Tool-Others) Octos: Inst. # scoop install octos
 (Tool-Security) PassTUI: Inst. # uv tool install -U passtui --python 3.14
 (Tool-Storage) RClone Manager: Inst. # yay -S --noconfirm rclone-manager
 (Tool-Storage) RClone Manager: Inst. # scoop install rclone-manager
@@ -252,6 +258,7 @@
 [Windows] Hotkey Detective: Inst. # scoop install hotkey-detective
 [Windows] IrfanView: Inst. # scoop install irfanview
 [Windows] JPEGView: Inst. # scoop install jpegview-fork
+[Windows] Keypirinha: Inst. # scoop install keypirinha
 [Windows] Link Shell Extension: Inst. # gsudo scoop install link-shell-extension-np
 [Windows] Magpie: Inst. # scoop install magpie
 [Windows] Mp3tag: Inst. # scoop install mp3tag

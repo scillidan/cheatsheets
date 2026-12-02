@@ -1,8 +1,3 @@
-(Wait) Carapace-bin: Inst. # scoop install carapace-bin
-(Wait) Octos: Inst. # scoop install octos
-(Wait) Windows Dual Key Remap: Inst. # scoop install dual-key-remap
-
-
 (3D) Blender Launcher: Inst. # scoop install blender-launcher
 (3D) Blender: Inst. # scoop install blender
 (3D) FreeCAD: Inst. # scoop install freecad
@@ -60,10 +55,11 @@
 (Git-Security) git-credential-oauth: Inst. # scoop install git-credential-oauth
 (Git-Track) git-bug: Inst. # scoop install git-bug
 (Git-Track) git-pkgs: Inst. # scoop install git-pkgs
-(Image-Editor) GIMP: Inst. # sudo pacman -S gimp
-(Image-Editor) GIMP: Inst. # scoop install gimp
-(Image-Editor) PhotoCraft: Inst. # scoop install photocraft
-(Image-Editor) LightCraft: Inst. # scoop install lightcraft
+(Image-Editor) Draw Pen: Inst. # scoop install drawpen
+(Image-Editor) draw.io: Inst. # scoop install draw.io
+(Image-Editor) LibreSprite: Inst. # scoop install libresprite
+(Image-Editor) MagicaVoxel: Inst. # scoop install magicavoxel
+(Image-Editor) Saber: Inst. # scoop install saber
 (Lint) rumdl: Inst. # scoop install rumdl
 (LLM) Codemark: Inst. # scoop install pile/codemark
 (LLM) Codemark: Conf. # codemark install-skill --agent agents --scope user
@@ -84,13 +80,8 @@
 (LLM-Ex) CodeGraph: Conf. # codegraph init -i
 (LLM-Ex) Plannotator: Inst. # scoop install plannotator
 (PDF) PDF ToC: Inst. # uv tool install -U pdf-toc
-(PDF) PDFCraft: Inst. # scoop install pdfcraft
-(PDF) PDFCraft: Conf. # Create a shortcut for pdfcraft.exe on %APPDATA%\Microsoft\Windows\SendTo\PdfCraft.lnk
 (Terminal) Reach: Inst. # scoop install reach
-(Terminal) Zellij: Inst. # sudo pacman -S zellij
-(Terminal) Zellij: Inst. # scoop install zellij
 (Tool) QEMU: Inst. # scoop install qemu
-(Tool) Vicinae: Inst. # scoop intall vicinae
 (Tool-Clean) Pinkbin: Inst. # scoop install pinkbin
 (Tool-Clean) rmlint: Inst. # scoop install rmlint
 (Tool-Download) kage: Inst. # scoop install kage

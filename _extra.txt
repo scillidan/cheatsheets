@@ -67,13 +67,8 @@
 (Image) upscayl-ncnn: Inst. # scoop install pile/upscayl-bin
 (Image) XnConvert: Inst. # scoop install xnconvert
 (Image) yoga: Inst. # pipx install --force yoga
-(Image-Editor) LibreSprite: Inst. # scoop install libresprite
-(Image-Editor) MagicaVoxel: Inst. # scoop install magicavoxel
-(Image-Editor) Darktable: Inst. # sudo pacman -S darktable
-(Image-Editor) Darktable: Inst. # scoop install darktable
-(Image-Editor) Draw Pen: Inst. # scoop install drawpen
-(Image-Editor) Inkscape: Inst. # sudo pacman -S inkscape
-(Image-Editor) Inkscape: Inst. # scoop install inkscape
+(Image-Editor) LightCraft: Inst. # scoop install lightcraft
+(Image-Editor) PhotoCraft: Inst. # scoop install photocraft
 (LLM) llmfit: Inst. # scoop install llmfit
 (LLM) llmfit: Inst. # sudo pacman -S llmfit-bin
 (LLM) OpenTab: Inst. # pipx install --force opentab-ai
@@ -107,6 +102,8 @@
 (PDF) NAPS2: Inst. # scoop install naps2
 (PDF) PDF Arranger: Inst. # sudo pacman -S pdfarranger
 (PDF) PDF Arranger: Inst. # scoop install pdfarranger
+(PDF) PDFCraft: Inst. # scoop install pdfcraft
+(PDF) PDFCraft: Conf. # Create a shortcut for pdfcraft.exe on %APPDATA%\Microsoft\Windows\SendTo\PdfCraft.lnk
 (PDF) marker: Inst. # uv tool install -w hf_transfer -w streamlit -U marker-pdf
 (PDF) pdfCropMargins: Inst. # uv tool install -U pdfCropMargins
 (PDF) presse: Inst. # scoop install pile/presse
@@ -196,5 +193,6 @@
 [Windows] MSEdgeRedirect: Inst. # scoop install msedgeredirect
 [Windows] Twinkle Tray: Inst. # scoop install twinkle-tray
 [Windows] VisualCppRedist AIO: Inst. # scoop install vcredist-aio
+[Windows] Windows Dual Key Remap: Inst. # scoop install dual-key-remap
 [Windows] whkd: Inst. # scoop install whkd
 [Windows] XBox One Controller Battery Indicator: Inst. # scoop install xb1cbi

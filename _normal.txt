@@ -285,9 +285,10 @@
 (PKG) GlazePKG (gpk): Inst. # scoop install glazepkg
 (PKG) Meta Package Manager: Inst. # scoop install meta-package-manager
 (PKG) keepkit: Inst. # scoop install pile/keepkit
-(Terminal) terminal-theme-switch: Inst. # scoop install terminal-theme-switch
 (Terminal) WezTerm: Inst. # sudo pacman -S wezterm
 (Terminal) WezTerm: Inst. # scoop install wezterm
+(Terminal) Zellij: Inst. # sudo pacman -S zellij
+(Terminal) Zellij: Inst. # scoop install zellij
 (Terminal-Misc) SSHFS: Inst. # gsudo scoop install winfsp-np sshfs-np
 (Terminal-Misc) SSHFS: Inst. # sudo pacman -S sshfs
 (Terminal-Misc) Starship: Inst. # scoop install starship
@@ -300,6 +301,7 @@
 (Tool) fend: Inst. # yay -S --noconfirm fend-bin
 (Tool) fend: Inst. # scoop install fend
 (Tool) TightVNC: Inst. # scoop install tightvnc
+(Tool) Vicinae: Inst. # scoop intall vicinae
 (Tool-Archive) 7-Zip: Inst. # sudo pacman -S 7zip
 (Tool-Archive) 7-Zip: Inst. # scoop install 7zip
 (Tool-Archive) Info-ZIP: Inst. # sudo pacman -S unzip
@@ -391,7 +393,6 @@
 [Windows] GlazePKG (gpk): Conf. # gpk hold brave calibre darktable etcher gimp gstreamer inkscape libreoffice llvm miniforge3 perl sigil thunderbird webview2 -m scoop
 [Windows] gsudo: Inst. # scoop install gsudo
 [Windows] Inno Setup: Inst. # scoop install innounp innounp-unicode
-[Windows] Keypirinha: Inst. # scoop install keypirinha
 [Windows] lessmsi: Depend. # scoop install lessmsi
 [Windows] LockHunter: Inst. # scoop install lockhunter
 [Windows] MiKTeX: Inst. # scoop install miktex
