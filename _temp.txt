@@ -4,6 +4,7 @@
 (Browse) TideMail: Inst. # scoop install tidemail
 (Browse) Vieb: Inst. # scoop install vieb
 (Code) code-minimap: Inst. # scoop install code-minimap
+(Data) mq: Inst. # scoop install mq
 (Data) Tidy Viewer (tv): Inst. # cargo install --force -f tidy-viewer
 (Dev) iii: Inst. # scoop install iii
 (Dev) mr boxington: Inst. # scoop install mr-boxington

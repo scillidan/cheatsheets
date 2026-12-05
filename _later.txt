@@ -19,13 +19,17 @@
 (Data) sq: Inst. # scoop install sq
 (Data) sqlit: Inst. # uv tool install -U sqlit-tui
 (Data) sqlmux: Inst. # scoop install sqlmux
+(Data) TOON: Inst. # bun add -g @toon-format/cli@latest
 (Dev) Config File Validator: Inst. # scoop install config-file-validator
 (Dev) dum: Inst. # scoop install dum
 (Dev) kondo: Inst. # scoop install kondo
 (Dev) mise-en-place: Inst. # scoop install mise
+(Dev) npkill: Inst. # bun add -g npkill@latest
 (Dev) OWASP Dependency-Check: Inst. # scoop install dependency-check
 (Dev-Editor) Tiled: Inst. # scoop install tiled
 (Dev-Web) Static Web Server: Inst. # scoop install static-web-server
+(Diff) diffnav: Inst. # scoop install diffnav
+(Diff) diffnav: Inst. # git diff | diffnav
 (Diff) dyff: Inst. # scoop install dyff
 (Diff) hunk: Inst. # scoop install hunk
 (Diff) JSON diff and patch: Inst. # scoop install jd
@@ -42,6 +46,7 @@
 (Git) chezmoi: Inst. # scoop install chezmoi
 (Git-Commit) Cocogitto: Inst. # scoop install cocogitto
 (Git-Commit) cz-git: Inst. # bun add -g czg
+(Git-History) git-knife: Inst. # scoop install git-knife
 (Git-Hook) hk: Inst. # scoop install hk
 (Git-Ignore) gig: Inst. # scoop install gig
 (Git-Merge) easy-conflict(ec): Inst. # scoop install pile/easy-conflict
@@ -60,6 +65,7 @@
 (Image-Editor) LibreSprite: Inst. # scoop install libresprite
 (Image-Editor) MagicaVoxel: Inst. # scoop install magicavoxel
 (Image-Editor) Saber: Inst. # scoop install saber
+(Lib) Bub: Inst. # scoop install nub
 (Lint) rumdl: Inst. # scoop install rumdl
 (LLM) Codemark: Inst. # scoop install pile/codemark
 (LLM) Codemark: Conf. # codemark install-skill --agent agents --scope user

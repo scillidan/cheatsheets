@@ -85,8 +85,6 @@
 (Git) Branchless workflow for Git: Conf. # git-branchless init [-- uninstall]
 (Git) critique: Inst. # bun add -g critique@latest
 (Git) deadbranch: Inst. # bin install github.com/armgabrielyan/deadbranch deadbranch.exe
-(Git) diffnav: Inst. # scoop install diffnav
-(Git) diffnav: Inst. # git diff | diffnav
 (Git) Dolt: Inst. # scoop install dolt
 (Git) ghgrab: Inst. # scoop install ghgrab
 (Git) Git Machete: Inst. # scoop install git-machete

@@ -253,7 +253,7 @@
 (LLM-Ex) Ponytail: Inst. # opencode plugin add @dietrichgebert/ponytail
 (LLM-Ex) rtk: Inst. # scoop install rtk
 (LLM-Ex) rtk: Conf. # rtk init -g --opencode
-(LLM-MCP) agnix: Inst. # scoop install pile/agnix
+(LLM-MCP) agnix: Inst. # scoop install agnix
 (LLM-MCP) Context7: Inst. # npx ctx7 setup --mcp --opencode
 (LLM-MCP) cq: Inst. # scoop install cq
 (LLM-MCP) cq: Conf. # cq install --target opencode
