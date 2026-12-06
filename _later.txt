@@ -86,6 +86,7 @@
 (LLM-Ex) CodeGraph: Conf. # codegraph init -i
 (LLM-Ex) Plannotator: Inst. # scoop install plannotator
 (PDF) PDF ToC: Inst. # uv tool install -U pdf-toc
+(Server) goshs: Inst. # scoop install goshs
 (Terminal) Reach: Inst. # scoop install reach
 (Tool) QEMU: Inst. # scoop install qemu
 (Tool-Clean) Pinkbin: Inst. # scoop install pinkbin
