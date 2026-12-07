@@ -262,6 +262,7 @@
 [Windows] Mp3tag: Inst. # scoop install mp3tag
 [Windows] Open Shell: Inst. # gsudo scoop install open-shell-np
 [Windows] QuickSwitch: Inst. # scoop install pile/quickswitch
+[Windows] rbenv for Windows: Inst. # scoop install rbenv
 [Windows] RBTray: Inst. # scoop install rbtray
 [Windows] RectangleWin: Inst. # scoop install rectanglewin
 [Windows] SharpKeys: Inst. # scoop install sharpkeys
