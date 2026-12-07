@@ -82,8 +82,6 @@
 (LLM) OpenSpec: Inst. # bun add -g @fission-ai/openspec@latest
 (LLM) OpenSpec: Conf. # openspec init
 (LLM) Tabby AI assistant: Inst. # scoop install tabby-agent-cuda
-(LLM-Ex) CodeGraph: Inst. # bun add -g @colbymchenry/codegraph@latest
-(LLM-Ex) CodeGraph: Conf. # codegraph init -i
 (LLM-Ex) Plannotator: Inst. # scoop install plannotator
 (PDF) PDF ToC: Inst. # uv tool install -U pdf-toc
 (Server) goshs: Inst. # scoop install goshs

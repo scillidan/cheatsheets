@@ -25,6 +25,8 @@
 (Git-Forge) SourceGit: Inst. # scoop install sourcegit
 (Git-Forge) gitas: Inst. # scoop install gitas
 (Image) split-manga-pages: Inst. # uv tool install -U split_manga_pages
+(LLM-Ex) CodeGraph: Inst. # bun add -g @colbymchenry/codegraph@latest
+(LLM-Ex) CodeGraph: Conf. # codegraph init -i
 (Media) XMedia Recode: Inst. # scoop install xmedia-recode
 (Model-Tool) Handy: Inst. # scoop install handy
 (Tool) ludwig: Inst. # scoop install ludwig
