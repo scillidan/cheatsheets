@@ -381,6 +381,10 @@
 [Windows] .NET: Depend. # gsudo scoop install windowsdesktop-runtime-lts
 [Windows] Autoruns: Inst. # scoop install https://raw.githubusercontent.com/niheaven/scoop-sysinternals/refs/heads/main/bucket/autoruns.json
 [Windows] clink: Inst. # scoop install clink clink-completions
+[Windows] clink-gizmos: Inst. # scoop install scripts/clink-gizmos
+[Windows] clink-wd: Inst. # scoop install scripts/clink-wd
+[Windows] clink-zellij-title: Inst. # scoop install scripts/clink-zellij-title
+[Windows] clink-zoxide: Inst. # scoop install scripts/clink-zoxide
 [Windows] DarkThumbs: Inst. #
 [Windows] Icaros: Inst. # gsudo scoop install icaros-np
 [Windows] DirX: Inst. # bin install github.com/chrisant996/dirx	dirx.exe
