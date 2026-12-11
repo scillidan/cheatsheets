@@ -46,6 +46,7 @@
 (Git) chezmoi: Inst. # scoop install chezmoi
 (Git-Commit) Cocogitto: Inst. # scoop install cocogitto
 (Git-Commit) cz-git: Inst. # bun add -g czg
+(Git-Forge) glab-tui: Inst. # scoop install glab-tui
 (Git-History) git-knife: Inst. # scoop install git-knife
 (Git-Hook) hk: Inst. # scoop install hk
 (Git-Ignore) gig: Inst. # scoop install gig
@@ -91,6 +92,7 @@
 (Tool-Clean) rmlint: Inst. # scoop install rmlint
 (Tool-Download) kage: Inst. # scoop install kage
 (Tool-Download) monolith: Inst. # scoop install monolith
+(Tool-Download) monolith-gui: Inst. # scoop install monolith-gui
 (Tool-Download) SingleFile CLI: Inst. # scoop install single-file-cli
 (Tool-Download) vsd: Inst. # scoop install vsd
 (Tool-Hardware) Binside: Inst. # scoop install binsider

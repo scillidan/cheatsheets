@@ -39,9 +39,9 @@
 (Git) gitoxide: Inst. # scoop install gitoxide
 (Git) ugit: Inst. # scoop install ugit
 (Git-Forge) GitLab CLI: Inst. # scoop install glab
-(Git-Forge) glab-tui: Inst. # scoop install pile/glab-tui
 (Image) AutoTrace: Inst. # sudo pacman -S autotrace
 (Image) Caesium Image Compressor: Inst. # scoop install caesium-image-compressor
+(Image) CaesiumCLT: Inst. # scoop install caesium-clt
 (Image) chaiNNer: Inst. # scoop install pile/chainner
 (Image) color-matcher: Inst. # uv tool install -U color-matcher
 (Image) didder: Inst. # scoop install didder
