@@ -142,7 +142,6 @@
 (Explor) Yazi: Ex. # ya pkg add ourongxing/fast-enter
 (Explor) Yazi: Ex. # ya pkg add TransientError/sticky-filter
 (Explor) Yazi: Ex. # ya pkg add masaki39/fd-fzf
-(Explor) Yazi: Ex. # ya pkg add gogongxt/initial-cwd
 (Explor) Yazi: Ex. # ya pkg add WindustH/clipboard-jump
 (Explor) Yazi: Ex. # ya pkg add mihem/zoxide-add
 (Explor) Yazi: Ex. # ya pkg add dedukun/bookmarks
