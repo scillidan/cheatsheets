@@ -6,6 +6,7 @@
 (Code) code-minimap: Inst. # scoop install code-minimap
 (Data) mq: Inst. # scoop install mq
 (Data) Tidy Viewer (tv): Inst. # cargo install --force -f tidy-viewer
+(Data) datui: Inst. # bin install github.com/derekwisong/datui datui.exe
 (Dev) iii: Inst. # scoop install iii
 (Dev) mr boxington: Inst. # scoop install mr-boxington
 (Dev) Maestro: Inst. # scoop install maestro

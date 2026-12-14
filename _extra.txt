@@ -125,7 +125,7 @@
 (Tool-Disk) diskus: Inst. # scoop install diskus
 (Tool-Download) Jackett: Inst. # scoop install jackett
 (Tool-Download) Jackett: Inst. # sudo pacman -S jackett
-(Tool-Download) Trafilatura: Inst. # uv tool install -U trafilatura
+(Tool-Download) Trafilatura: Inst. # uv tool install -U trafilatura --with PySocks
 (Tool-Download) html-to-markdown: Inst. # scoop install html-to-markdown
 (Tool-Download) html2md: Inst. # scoop install html2md
 (Tool-Download) Media Downloader: Inst. # scoop install media-downloader
