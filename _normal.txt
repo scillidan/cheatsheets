@@ -245,8 +245,8 @@
 (LLM) OpenCode: Inst. # scoop install opencode2
 (LLM) OpenCode: Conf. # npm config set registry https://mirrors.cloud.tencent.com/npm/
 (LLM) Repomix: Inst. # bun add -g repomix@latest
-(LLM-Ex) Magic Context: Inst. # bun add -g @cortexkit/magic-context@latest
-(LLM-Ex) Magic Context: Conf. # magic-context setup
+(LLM-Ex) Context Mode: Inst. # bun add -g context-mode@latest
+(LLM-Ex) Context Mode: Conf. # context-mode setup
 (LLM-Ex) OpenCode Browse: bun add -g @opencode/browse@latest && browse install
 (LLM-Ex) OpenCode quota: Inst. # bun add -g @slkiser/opencode-quota@latest
 (LLM-Ex) OpenCode quota: Conf. # opencode-quota init
@@ -281,6 +281,7 @@
 (PDF) Stirling-PDF: Inst. # scoop install stirling-pdf
 (PKG) bin: Inst. # scoop install bin
 (PKG) Cargo: Inst. # cargo search --registry crates-io
+(PKG) cargo-cache-ng: Inst. # cargo install -f cargo-cache-ng
 (PKG) eget: Inst. # scoop install eget
 (PKG) GlazePKG (gpk): Inst. # scoop install glazepkg
 (PKG) Meta Package Manager: Inst. # scoop install meta-package-manager
