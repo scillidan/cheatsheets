@@ -198,6 +198,7 @@
 (Tool-Download) gutenbit: Inst. # uv tool install -U gutenbit
 (Tool-Download) issue2md: Inst. # go install github.com/bigwhite/issue2md/cmdline/issue2md@latest
 (Tool-Download) nyaa: Inst. # bin install github.com/Beastwick18/nyaa nyaa.exe
+(Tool-Download) Trafilatura: Inst. # uv tool install -U trafilatura --with PySocks
 (Tool-Font) FontFor: Inst. # scoop install pile/fontfor
 (Tool-Font) ttf2woff2: Inst. # bun add -g ttf2woff2@latest
 (Tool-Font) Webify: Inst. # scoop install pile/webify
