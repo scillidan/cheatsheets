@@ -16,6 +16,7 @@
 (Data) jqp: Inst. # scoop install jqp
 (Data) Lazysql: Inst. # scoop install lazysql
 (Data) rainfrog: Inst. # scoop install rainfrog
+(Depend) libqrencode: Inst. # scoop install qrencode
 (Dev) fzf-make: Inst. # yay -S --noconfirm fzf-make
 (Dev) fzf-make: Inst. # cargo +1.90.0 install --git https://github.com/kyu08/fzf-make
 (Dev) Gaze: Inst. # bin install github.com/wtetsu/gaze gaze.exe

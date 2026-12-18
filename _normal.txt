@@ -39,7 +39,6 @@
 (Depend) huggingface_hub: Env. # HF_MIRROR=https://hf-mirror.com
 (Depend) huggingface_hub: Env. # # HF_MIRROR=https://huggingface.co
 (Depend) huggingface_hub: Conf. # hf auto login
-(Depend) libqrencode: Inst. # scoop install qrencode
 (Depend) LLVM: Inst. # scoop install llvm
 (Depend) Lynx: Inst. # scoop install lynx
 (Depend) Pandoc: Inst. # sudo pacman -S pandoc-cli
