@@ -126,6 +126,7 @@
 (LLM) Pi: Ex. # pi install npm:@ff-labs/pi-fff
 (LLM) Pi: Ex. # pi install npm:pi-autoresearch
 (LLM) Pi: Ex. # pi install npm:pi-lens
+(LLM) Skills Manager: Inst. # scoop install skills-manager
 (LLM) Skills: Ex. # skills add -g https://github.com/juliusbrussee/caveman --skill caveman
 (LLM) Skills: Ex. # skills add -g https://github.com/cloudflare/security-audit-skill --skill security-audit
 (LLM) Skills: Ex. # skills add -g https://github.com/github/awesome-copilot --skill git-commit
@@ -141,7 +142,6 @@
 (LLM) Skills: Ex. # skills add https://github.com/Dammyjay93/interface-design --skill interface-design
 (LLM) Skills: Ex. # skills add https://github.com/wheresryan22/anatomy --skill anatomy
 (LLM) Skills: Ex. # skills add https://github.com/shadcn/improve --skill improve
-(LLM) Skills: Ex. # skills add https://github.com/rams/rams-ai --skill rams
 (LLM) Skills: Ex. # skills install earthtojake/text-to-cad
 (LLM) Tokscale: Inst. # bun add -g tokscale@latest
 (LLM-Ex) Magic Context: Inst. # bun add -g @cortexkit/magic-context@latest
@@ -197,6 +197,7 @@
 (Tool-Disk) Ext4Fsd: Inst. # gsudo scoop install ext4fsd-np
 (Tool-Download) gutenbergpy: Inst. # uv tool install -U gutenbergpy
 (Tool-Download) gutenbit: Inst. # uv tool install -U gutenbit
+(Tool-Download) Hydra Download Manager: Inst. # scoop install hdm
 (Tool-Download) issue2md: Inst. # go install github.com/bigwhite/issue2md/cmdline/issue2md@latest
 (Tool-Download) nyaa: Inst. # bin install github.com/Beastwick18/nyaa nyaa.exe
 (Tool-Download) Trafilatura: Inst. # uv tool install -U trafilatura --with PySocks

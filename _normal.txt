@@ -230,7 +230,7 @@
 (LLM) Skills: Ex. # skills add -g https://github.com/mattpocock/skills --skill grill-me
 (LLM) Skills: Ex. # skills add -g https://github.com/mattpocock/skills --skill prototype
 (LLM) Skills: Ex. # skills add -g https://github.com/blader/humanizer --skill humanizer
-(LLM) Skills: Ex. # skills add -g ayghri/i-have-adhd
+(LLM) Skills: Ex. # skills add -g https://github.com/ayghri/i-have-adhd --skill i-have-adhd
 (LLM) Skills: Ex. # skills add -g https://github.com/google-gemini/gemini-cli --skill code-reviewer
 (LLM) Skills: Ex. # skills add -g https://github.com/mattpocock/skills --skill tdd
 (LLM) Skills: Ex. # skills add -g https://github.com/mattpocock/skills --skill diagnosing-bugs
@@ -238,6 +238,7 @@
 (LLM) Skills: Ex. # skills add -g https://github.com/xixu-me/skills --skill github-actions-docs
 (LLM) Skills: Ex. # skills add -g https://github.com/jamditis/claude-skills-journalism --skill web-scraping
 (LLM) Skills: Ex. # skills add -g https://github.com/wshobson/agents --skill shellcheck-configuration
+(LLM) skillshare: Inst. # scoop install skillshare
 (LLM) llama.cpp: Inst. # scoop install llama.cpp-cu124
 (LLM) llama-swap: Inst. # scoop install llama-swap
 (LLM) OpenCode: Inst. # paru -S opencode

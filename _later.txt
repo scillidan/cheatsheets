@@ -79,6 +79,7 @@
 (LLM) Skills: Ex. # skills add https://github.com/bahayonghang/academic-writing-skills --skill latex-paper-en
 (LLM) Skills: Ex. # skills add https://github.com/wshobson/agents --skill godot-gdscript-patterns
 (LLM) Skills: Ex. # skills add https://github.com/chongdashu/love2d-pocket-bomber-game --skill love2d-gamedev
+(LLM) Skills: Ex. # skills add https://github.com/shadcn-ui/ui --skill shadcn
 (LLM) OpenSpec: Inst. # bun add -g @fission-ai/openspec@latest
 (LLM) OpenSpec: Conf. # openspec init
 (LLM) Tabby AI assistant: Inst. # scoop install tabby-agent-cuda
