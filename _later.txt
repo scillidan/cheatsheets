@@ -25,7 +25,6 @@
 (Dev) kondo: Inst. # scoop install kondo
 (Dev) mise-en-place: Inst. # scoop install mise
 (Dev) npkill: Inst. # bun add -g npkill@latest
-(Dev) OWASP Dependency-Check: Inst. # scoop install dependency-check
 (Dev-Editor) Tiled: Inst. # scoop install tiled
 (Dev-Web) Static Web Server: Inst. # scoop install static-web-server
 (Diff) diffnav: Inst. # scoop install diffnav

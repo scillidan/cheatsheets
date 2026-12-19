@@ -213,6 +213,7 @@
 (Tool-Monitor) Btop: Inst. # scoop install btop
 (Tool-Monitor) HWiNFO: Inst. # scoop install hwinfo
 (Tool-Others) Octos: Inst. # scoop install octos
+(Tool-Security) OWASP Dependency-Check: Inst. # scoop install dependency-check
 (Tool-Security) PassTUI: Inst. # uv tool install -U passtui --python 3.14
 (Tool-Storage) RClone Manager: Inst. # yay -S --noconfirm rclone-manager
 (Tool-Storage) RClone Manager: Inst. # scoop install rclone-manager
