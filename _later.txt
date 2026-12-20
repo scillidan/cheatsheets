@@ -78,6 +78,8 @@
 (LLM) Skills: Ex. # skills add https://github.com/lucifer1004/claude-skill-typst --skill typst
 (LLM) Skills: Ex. # skills add https://github.com/bahayonghang/academic-writing-skills --skill latex-paper-en
 (LLM) Skills: Ex. # skills add https://github.com/wshobson/agents --skill godot-gdscript-patterns
+(LLM) Skills: Ex. # skills add https://github.com/htdt/godogen --skills asset-gen
+(LLM) Skills: Ex. # skills add https://github.com/htdt/godogen --skills engine-guide
 (LLM) Skills: Ex. # skills add https://github.com/chongdashu/love2d-pocket-bomber-game --skill love2d-gamedev
 (LLM) Skills: Ex. # skills add https://github.com/shadcn-ui/ui --skill shadcn
 (LLM) OpenSpec: Inst. # bun add -g @fission-ai/openspec@latest
