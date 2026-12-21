@@ -69,19 +69,31 @@
 (Lint) rumdl: Inst. # scoop install rumdl
 (LLM) Codemark: Inst. # scoop install pile/codemark
 (LLM) Codemark: Conf. # codemark install-skill --agent agents --scope user
+(LLM) DeskDive: Inst. # scoop install deskdive
 (LLM) Skills: Ex. # skills add https://github.com/mattpocock/skills --skill grill-with-docs
+(LLM) Skills: Ex. # skillshare install -p --track --kind skill https://github.com/mattpocock/skills/skills/engineering/grill-with-docs
 (LLM) Skills: Ex. # skills add https://github.com/mattpocock/skills --skill to-prd
 (LLM) Skills: Ex. # skills add https://github.com/mattpocock/skills --skill to-issues
 (LLM) Skills: Ex. # skills add https://github.com/mattpocock/skills --skill improve-codebase-architecture
+(LLM) Skills: Ex. # skillshare install -p --track --kind skill https://github.com/mattpocock/skills/skills/engineering/improve-codebase-architecture
 (LLM) Skills: Ex. # skills add https://github.com/vercel-labs/agent-skills --skill web-design-guidelines
+(LLM) Skills: Ex. # skillshare install -p --track --kind skill https://github.com/vercel-labs/agent-skills/skills/web-design-guidelines
 (LLM) Skills: Ex. # skills add https://github.com/emilkowalski/skills --skill improve-animations
+(LLM) Skills: Ex. # skillshare install -p --track --kind skill https://github.com/emilkowalski/skills/skills/improve-animations
+(LLM) Skills: Ex. # skills add https://github.com/mattpocock/skills --skill writing-for-agents
+(LLM) Skills: Ex. # skillshare install -p --track --kind skill https://github.com/mattpocock/skills/skills/productivity/writing-for-agents
 (LLM) Skills: Ex. # skills add https://github.com/lucifer1004/claude-skill-typst --skill typst
+(LLM) Skills: Ex. # skillshare install -p --track --kind skill https://github.com/lucifer1004/claude-skill-typst/skills/typst
 (LLM) Skills: Ex. # skills add https://github.com/bahayonghang/academic-writing-skills --skill latex-paper-en
+(LLM) Skills: Ex. # skillshare install -p --track --kind skill https://github.com/bahayonghang/academic-writing-skills/academic-writing-skills/latex-paper-en
 (LLM) Skills: Ex. # skills add https://github.com/wshobson/agents --skill godot-gdscript-patterns
+(LLM) Skills: Ex. # skillshare install -p --track --kind skill https://github.com/wshobson/agents/plugins/game-development/skills/godot-gdscript-patterns
 (LLM) Skills: Ex. # skills add https://github.com/htdt/godogen --skills asset-gen
+(LLM) Skills: Ex. # skillshare install -p --track --kind skill https://github.com/htdt/godogen/skills/asset-gen
 (LLM) Skills: Ex. # skills add https://github.com/htdt/godogen --skills engine-guide
+(LLM) Skills: Ex. # skillshare install -p --track --kind skill https://github.com/htdt/godogen/skills/engine-guide
 (LLM) Skills: Ex. # skills add https://github.com/chongdashu/love2d-pocket-bomber-game --skill love2d-gamedev
-(LLM) Skills: Ex. # skills add https://github.com/shadcn-ui/ui --skill shadcn
+(LLM) Skills: Ex. # skillshare install -p --track --kind skill https://github.com/chongdashu/love2d-pocket-bomber-game/.claude/skills/love2d-gamedev
 (LLM) OpenSpec: Inst. # bun add -g @fission-ai/openspec@latest
 (LLM) OpenSpec: Conf. # openspec init
 (LLM) Tabby AI assistant: Inst. # scoop install tabby-agent-cuda

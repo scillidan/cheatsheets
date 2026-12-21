@@ -224,21 +224,38 @@
 (LLM) cxt: Inst. # scoop install pile/cxt
 (LLM) Skills: Inst. # bun add -g skills@latest
 (LLM) Skills: Ex. # skills add -g https://github.com/vercel-labs/skills --skill find-skills
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/vercel-labs/skills/skills/find-skills
 (LLM) Skills: Ex. # skills add -g https://github.com/anthropics/skills --skill skill-creator
-(LLM) Skills: Ex. # skills add -g https://github.com/mattpocock/skills --skill writing-for-agents
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/anthropics/skills/skills/skill-creator
 (LLM) Skills: Ex. # skills add -g https://github.com/forrestchang/andrej-karpathy-skills --skill karpathy-guidelines
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/forrestchang/andrej-karpathy-skills/skills/karpathy-guidelines
 (LLM) Skills: Ex. # skills add -g https://github.com/mattpocock/skills --skill grill-me
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/mattpocock/skills/skills/productivity/grill-me
 (LLM) Skills: Ex. # skills add -g https://github.com/mattpocock/skills --skill prototype
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/mattpocock/skills/skills/engineering/prototype
 (LLM) Skills: Ex. # skills add -g https://github.com/blader/humanizer --skill humanizer
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/blader/humanizer/skills/humanizer
 (LLM) Skills: Ex. # skills add -g https://github.com/ayghri/i-have-adhd --skill i-have-adhd
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/ayghri/i-have-adhd/skills/i-have-adhd
 (LLM) Skills: Ex. # skills add -g https://github.com/google-gemini/gemini-cli --skill code-reviewer
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/google-gemini/gemini-cli/.gemini/skills/code-reviewer
 (LLM) Skills: Ex. # skills add -g https://github.com/mattpocock/skills --skill tdd
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/mattpocock/skills/skills/engineering/tdd
 (LLM) Skills: Ex. # skills add -g https://github.com/mattpocock/skills --skill diagnosing-bugs
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/mattpocock/skills/skills/engineering/diagnosing-bugs
 (LLM) Skills: Ex. # skills add -g https://github.com/juliusbrussee/caveman --skill caveman-commit
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/juliusbrussee/caveman/skills/caveman-commit
 (LLM) Skills: Ex. # skills add -g https://github.com/xixu-me/skills --skill github-actions-docs
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/xixu-me/skills/skills/github-actions-docs
 (LLM) Skills: Ex. # skills add -g https://github.com/jamditis/claude-skills-journalism --skill web-scraping
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/jamditis/claude-skills-journalism/dev-toolkit/skills/web-scraping
 (LLM) Skills: Ex. # skills add -g https://github.com/wshobson/agents --skill shellcheck-configuration
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/wshobson/agents/plugins/shell-scripting/skills/shellcheck-configuration
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/modem-dev/hunk/.agents/skills/hunk-review
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/mozilla-ai/cq/plugins/cq/skills/cq
+(LLM) Skills: Ex. # skillshare install -g --track --kind skill https://github.com/upstash/context7/skills/context7-mcp
 (LLM) skillshare: Inst. # scoop install skillshare
+(LLM) skillshare: Conf. # skillshare init
 (LLM) llama.cpp: Inst. # scoop install llama.cpp-cu124
 (LLM) llama-swap: Inst. # scoop install llama-swap
 (LLM) OpenCode: Inst. # paru -S opencode
