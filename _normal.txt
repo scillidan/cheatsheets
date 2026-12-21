@@ -4,6 +4,7 @@
 (Browse) links: Inst. # sudo pacman -S links
 (Browse) links: Inst. # scoop install links
 (Browse) qutebrowser: Inst. # scoop install qutebrowser
+(Browse) qutebrowser: Conf. # uv tool install --with adblock --force qutebrowser
 (Browse) reader: Inst. # sudo pacman -S reader
 (Browse) reader: Inst. # scoop install pile/reader
 (Browse) Thunderbird: Inst. # sudo pacman -S thunderbird thunderbird-i18n-zh-cn
