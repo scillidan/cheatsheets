@@ -46,6 +46,7 @@
 (Git-Commit) Cocogitto: Inst. # scoop install cocogitto
 (Git-Commit) cz-git: Inst. # bun add -g czg
 (Git-Forge) glab-tui: Inst. # scoop install glab-tui
+(Git-History) git-igitt: Inst. # scoop install git-igitt
 (Git-History) git-knife: Inst. # scoop install git-knife
 (Git-Hook) hk: Inst. # scoop install hk
 (Git-Ignore) gig: Inst. # scoop install gig
@@ -101,6 +102,7 @@
 (PDF) PDF ToC: Inst. # uv tool install -U pdf-toc
 (Server) goshs: Inst. # scoop install goshs
 (Terminal) Reach: Inst. # scoop install reach
+(Terminal) sshs: Inst. # scoop install sshs
 (Tool) QEMU: Inst. # scoop install qemu
 (Tool-Clean) Pinkbin: Inst. # scoop install pinkbin
 (Tool-Clean) rmlint: Inst. # scoop install rmlint
