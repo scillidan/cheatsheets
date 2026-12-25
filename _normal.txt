@@ -1,6 +1,3 @@
-(Bug)(LLM-Ex) opencode-console-notify : Inst. # scoop install opencode-console-notify
-(Bug)(LLM-Ex) opencode-console-notify : Conf. # opencode-notify install
-
 (Browse) links: Inst. # sudo pacman -S links
 (Browse) links: Inst. # scoop install links
 (Browse) qutebrowser: Inst. # scoop install qutebrowser
@@ -162,7 +159,7 @@
 (Explor) Yazi: Ex. # ya pkg add AminurAlam/yazi-plugins:font-sample
 (Explor) Yazi: Ex. # ya pkg add DervexDev/f3d
 (Font) LXGW Wenkai GB: Inst. # scoop install fonts/LXGW-Wenkai-GB fonts/LXGW-Wenkai-Mono fonts/LXGW-Wenkai-Mono-TC
-(Font) Monaspace: Inst. # scoop install Monaspace-NF-Mono
+(Font) Monaspace: Inst. # scoop install fonts/Monaspace-Argon-NF
 (Font) Sarasa Term SC Nerd: Inst. # scoop install fonts/Sarasa-Term-SC-Nerd
 (Font) Sarasa Mono SC: Inst. # scoop install fonts/Sarasa-Mono-SC
 (Font) Smiley Sans: Inst. # scoop install fonts/Smiley-Sans
@@ -188,12 +185,14 @@
 (Git) Git: Inst. # scoop install git
 (Git) Git: Conf. # git config --global user.email "user@email.com"
 (Git) Git: Conf. # git config --global user.name "username"
-(Git) Git Extras: Inst. # scoop install bash/git-extras
-(Git) git-open: Inst. # scoop install bash/git-open
-(Git) git-sync: Inst. # scoop install bash/git-sync
+(Git) Git Extras: Inst. # scoop install scripts/git-extras
+(Git) git-open: Inst. # scoop install git-open
+(Git) git-sync: Inst. # scoop install scripts/git-sync
 (Git) git-sync: Conf. # git config --bool branch.main.sync true
 (Git) lazygit: Inst. # sudo pacman -S lazygit
 (Git) lazygit: Inst. # scoop install lazygit
+(Github CLI) gh-notify: Inst. # scoop install scripts/gh-notify
+(Github CLI) gh-tidy: Inst. # scoop install scripts/gh-tidy
 (Git-Changelog) git-cliff: Inst. # scoop install git-cliff
 (Git-Commit) gitmsg: Inst. # bun add -g @latest@razakadam74/gitmsg
 (Git-Commit) OpenCommit: Inst. # bun add -g opencommit@latest
@@ -312,7 +311,6 @@
 (Terminal-Misc) SSHFS: Inst. # gsudo scoop install winfsp-np sshfs-np
 (Terminal-Misc) SSHFS: Inst. # sudo pacman -S sshfs
 (Terminal-Misc) Starship: Inst. # scoop install starship
-(Terminal-Misc) terminal-theme-switch: Inst. # scoop install bash/terminal-theme-switch
 (Tool) bttf: Inst. # scoop install bttf
 (Tool) carl: Inst. # cargo install --force -f carl
 (Tool) Delect It Easy: Inst. # yay -S --noconfirm detect-it-easy-bin
@@ -366,7 +364,7 @@
 (Util-Env) envlens: Inst. # scoop install envlens
 (Util-Env) envx: Inst. # scoop install pile/envx
 (Util-Env) direnv: Inst. # scoop install direnv
-(Util-Env) RefrEnv: Inst. # scoop install bash/refrenv
+(Util-Env) RefrEnv: Inst. # scoop install scripts/refrenv
 (Util-Find) ast-grep: Inst. # pacman -S ast-grep
 (Util-Find) ast-grep: Inst. # scoop install ast-grep
 (Util-Find) fd: Inst. # sudo pacman -S fd
@@ -401,6 +399,7 @@
 [Windows] .NET: Depend. # gsudo scoop install windowsdesktop-runtime-lts
 [Windows] Autoruns: Inst. # scoop install https://raw.githubusercontent.com/niheaven/scoop-sysinternals/refs/heads/main/bucket/autoruns.json
 [Windows] clink: Inst. # scoop install clink clink-completions
+[Windows] clink-clink-yaml-alias: Inst. # scoop install scripts/clink-yaml-alias
 [Windows] clink-gizmos: Inst. # scoop install scripts/clink-gizmos
 [Windows] clink-wd: Inst. # scoop install scripts/clink-wd
 [Windows] clink-zellij-title: Inst. # scoop install scripts/clink-zellij-title
@@ -432,10 +431,10 @@
 [Windows] Scoop: # scoop bucket add Nonportable
 [Windows] Scoop: # scoop bucket add Versions
 [Windows] Scoop: # scoop bucket add Java
-[Windows] Scoop: # scoop bucket add nerd-fonts
-[Windows] Scoop: # scoop bucket add bash https://github.com/scillidan/scoop-bash
 [Windows] Scoop: # scoop bucket add pile https://github.com/scillidan/scoop-pile
 [Windows] Scoop: # scoop bucket add fonts https://github.com/scillidan/scoop-fonts
+[Windows] Scoop: # scoop bucket add scripts https://github.com/scillidan/scoop-scripts
+[Windows] Scoop: # scoop bucket add share https://github.com/scillidan/scoop-share
 [Windows] SD Memory Card Formatter: Inst. # scoop install sd-card-formatter
 [Windows] Servy: Inst. # scoop install servy
 [Windows] ShellExView: Inst. # scoop install https://raw.githubusercontent.com/kodybrown/scoop-nirsoft/refs/heads/master/bucket/shellexview.json

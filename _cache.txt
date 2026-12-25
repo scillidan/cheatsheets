@@ -146,6 +146,8 @@
 (LLM) Tokscale: Inst. # bun add -g tokscale@latest
 (LLM-Ex) Magic Context: Inst. # bun add -g @cortexkit/magic-context@latest
 (LLM-Ex) Magic Context: Conf. # magic-context setup
+(LLM-Ex) opencode-console-notify : Inst. # scoop install opencode-console-notify
+(LLM-Ex) opencode-console-notify : Conf. # opencode-notify install
 (LLM-Ex) QMD: Inst. # bun add -g @tobilu/qmd@latest
 (LLM-Ex) REA: Inst. # npx rea-agents setup
 (LLM-MCP) HAPI: Inst. # scoop install hapi
