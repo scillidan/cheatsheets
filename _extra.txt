@@ -5,6 +5,7 @@
 (Audio) AudioBookConverter: Inst. # scoop install audiobookconverter
 (Browse) eilmeldung: Inst. # scoop install eilmeldung
 (Code) Sloc Cloc and Code (scc): Inst. # scoop install scc
+(Dev) dum: Inst. # scoop install dum
 (Dev) Watchman: Inst. # scoop install watchman
 (Dev-Game) godl: Inst. # scoop install pile/godl
 (Dev-Game) GodotHub: Inst. # scoop install godothub
@@ -38,7 +39,6 @@
 (Git) GIT quick statistics: Inst. # scoop install git-quick-stats
 (Git) gitoxide: Inst. # scoop install gitoxide
 (Git) ugit: Inst. # scoop install ugit
-(Git-Forge) GitLab CLI: Inst. # scoop install glab
 (Image) AutoTrace: Inst. # sudo pacman -S autotrace
 (Image) Caesium Image Compressor: Inst. # scoop install caesium-image-compressor
 (Image) CaesiumCLT: Inst. # scoop install caesium-clt
@@ -114,7 +114,6 @@
 (Subtitle) PgsToSrt: Inst. # scoop install pile/pgstosrt
 (Subtitle) seconv: Inst. # scoop install seconv
 (Subtitle) Subtitle Edit: Inst. # scoop install subtitleedit
-(Subtitle) alass: Inst. # scoop install alass
 (Subtitle) subaligner: Inst. # uv tool install -U subaligner
 (Subtitle) subsetzer: Inst. # uv tool install -U git+https://github.com/scillidan/subsetzer-fork
 (Tool-Clean) dupeGuru: Inst. # scoop install dupeguru
@@ -157,6 +156,8 @@
 (Tool-Security) andcli: Inst. # scoop install andcli
 (Tool-Sync) rsync: Inst. # scoop install cwrsync
 (Tool-Sync) rsync: Inst. # sudo pacman -S rsync
+(Util-Process) mprocs: Inst. # yay -S --noconfirm mprocs-bin
+(Util-Process) mprocs: Inst. # scoop install mprocs
 (Video) HandBrake: Inst. # sudo pacman -S handbrake handbrake-cli
 (Video) HandBrake: Inst. # scoop install handbrake handbrake-cli
 (Video) LosslessCut: Inst. # yay -S --noconfirm losslesscut-bin
@@ -167,6 +168,8 @@
 (Video-Editor) Kdenlive: Inst. # sudo pacman -S kdenlive
 (Video-Editor) Kdenlive: Inst. # scoop install kdenlive
 (View) hexyl: Inst. # scoop install hexyl
+(View) Onefetch: Inst. # sudo pacman -S onefetch
+(View) Onefetch: Inst. # scoop install onefetch
 (Viewer) YACReader: Inst. # scoop install yacreader
 
 
@@ -193,5 +196,4 @@
 [Windows] Twinkle Tray: Inst. # scoop install twinkle-tray
 [Windows] VisualCppRedist AIO: Inst. # scoop install vcredist-aio
 [Windows] Windows Dual Key Remap: Inst. # scoop install dual-key-remap
-[Windows] whkd: Inst. # scoop install whkd
 [Windows] XBox One Controller Battery Indicator: Inst. # scoop install xb1cbi

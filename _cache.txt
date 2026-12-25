@@ -168,7 +168,10 @@
 (PDF) Deskew: Inst. # uv tool install -U deskew
 (PDF) img2pdf: Inst. # uv tool install -w pymupdf -U img2pdf
 (PDF) page-dewarp: Inst. # uv tool install -U page-dewarp
+(PDF) Stirling-PDF: Inst. # yay -S --noconfirm stirling-pdf-bin
+(PDF) Stirling-PDF: Inst. # scoop install stirling-pdf
 (PDF) THE PDFALYZER: Inst. # uv tool install -U pdfalyzer
+(Subtitle) alass: Inst. # scoop install alass
 (Subtitle) ass2srt: Inst. # uv tool install -U ass2srt
 (Subtitle) sub-batch: Inst. # scoop install pile/sub-batch
 (Subtitle) Subloader: Inst. # scoop install https://raw.githubusercontent.com/Valyreon/Subloader/master/subloader.json
@@ -179,6 +182,8 @@
 (Terminal-Misc) Carapace-bin: Inst. # scoop install carapace-bin
 (Terminal-Misc) LazySSH: Inst. # sudo yay -S --noconfirm lazyssh-bin
 (Terminal-Misc) LazySSH: Inst. # scoop install lazyssh
+(Terminal-Misc) SSHFS: Inst. # gsudo scoop install winfsp-np sshfs-np
+(Terminal-Misc) SSHFS: Inst. # sudo pacman -S sshfs
 (Terminal-Misc) SSHM: Inst. # scoop install sshm
 (Tool) beancount: Inst. # pipx install --force beanquery
 (Tool) daktilo: Inst. # sudo pacman -S daktilo
@@ -211,11 +216,14 @@
 (Tool-Hardware) Horizon EDA: Inst. # scoop install horizon-eda
 (Tool-Hardware) MTUI: Inst. # bin install github.com/inowattio/MTUI mtui.exe
 (Tool-Keyboard) komokana: Inst. # scoop install kanata komokana
+(Tool-Misc) Octos: Inst. # scoop install octos
 (Tool-Keyboard) Uncap: Inst. # scoop install uncap
 (Tool-Monitor) Btop: Inst. # sudo pacman -S btop
 (Tool-Monitor) Btop: Inst. # scoop install btop
 (Tool-Monitor) HWiNFO: Inst. # scoop install hwinfo
-(Tool-Others) Octos: Inst. # scoop install octos
+(Tool-Monitor) NeoHtop: Inst. # scoop install neohtop
+(Tool-OCR) Flameshot: Inst. # sudo pacman -S flameshot
+(Tool-OCR) Flameshot: Inst. # scoop install flameshot
 (Tool-Security) OWASP Dependency-Check: Inst. # scoop install dependency-check
 (Tool-Security) PassTUI: Inst. # uv tool install -U passtui --python 3.14
 (Tool-Storage) RClone Manager: Inst. # yay -S --noconfirm rclone-manager
@@ -225,7 +233,6 @@
 (Tool-Sync) syncthing: Inst. # scoop install syncthing
 (Tool-Sync) Unison: Inst. # scoop install unison
 (Tool-Sync) Unison: Conf. # subl %USERPROFILE%\.unison\<profile>.prf
-(Tool-Terminal) termscp: Inst. # scoop install termscp
 (Util) rip2: Inst. # scoop install rip
 (Util) Untree: Inst. # bin install github.com/codeinred/untree untree.exe
 (Video) glslViewer: Inst. # scoop install glslviewer
@@ -244,8 +251,6 @@
 (Video) video-to-ascii: Inst. # uv tool install -U video-to-ascii
 (View) dawn: Inst. # scoop install pile/dawne
 (View) mdterm: Inst. # scoop install pile/mdterm
-(View) Onefetch: Inst. # sudo pacman -S onefetch
-(View) Onefetch: Inst. # scoop install onefetch
 (Viewer) Markview: Inst. # scoop install markview
 (Viewer) qView: Inst. # yay -S --noconfirm qview-bin
 (Viewer) qView: Inst. # scoop install qview
@@ -254,11 +259,12 @@
 [Windows] AutoHotkey: Inst. # scoop install autohotkey1.1
 [Windows] Bulk Rename Command: Inst. # scoop install bulk-rename-command
 [Windows] Bulk Rename Utility: Inst. # scoop install bulk-rename-utility
-[Windows] CPU-Z: Inst. # scoop install cpu-z
 [Windows] Caffeine: Inst. # scoop install caffeine
 [Windows] CenterTaskbar: Inst. # scoop install centertaskbar
+[Windows] CPU-Z: Inst. # scoop install cpu-z
 [Windows] DeskPins: Inst. # scoop install deskpins
 [Windows] Ditto: Inst. # scoop install ditto
+[Windows] dnGrep: Inst. # scoop install dngrep
 [Windows] GPU-Z: Inst. # scoop install gpu-z
 [Windows] HostsFileEditor: Inst. # scoop install hosts-file-editor
 [Windows] Hotkey Detective: Inst. # scoop install hotkey-detective
@@ -273,20 +279,23 @@
 [Windows] rbenv for Windows: Inst. # scoop install pile/rbenv
 [Windows] RBTray: Inst. # scoop install rbtray
 [Windows] RectangleWin: Inst. # scoop install rectanglewin
+[Windows] resizer2: Inst. # scoop install resizer2
 [Windows] SharpKeys: Inst. # scoop install sharpkeys
+[Windows] SilentCMD: Inst. # scoop install silentcmd
 [Windows] Sizer: Inst. # scoop install pile/sizer
 [Windows] SmartTaskbar: Inst. # scoop install smarttaskbar
+[Windows] SSHFS-Win Manager: Inst. # scoop install sshfs-win-manager
 [Windows] StaxRip: Inst. # scoop install staxrip
 [Windows] SyncTrayzor: Inst. # scoop install synctrayzor
 [Windows] T-Clock: Inst. # scoop install t-clock
 [Windows] Text Grab: Inst. # scoop install text-grab
 [Windows] Virtual Desktop Manager: Inst. # scoop install pile/virgo-fork
+[Windows] wcap: Inst. # scoop install wcap
 [Windows] Win10_BrightnessSlider: Inst. # scoop install win10_brightnessslider
 [Windows] WinCDEmu: Inst. # scoop install wincdemu
 [Windows] Window Switcher: Inst. # scoop install window-switcher
-[Windows] dnGrep: Inst. # scoop install dngrep
-[Windows] resizer2: Inst. # scoop install resizer2
-[Windows] wcap: Inst. # scoop install wcap
+[Windows] WinSCP: Inst. # scoop install winscp
+[Windows] WinSSHTerm: Inst. # scoop install winsshterm putty winscp vcxsrv
 
 
 [Arch] Flacon: Inst. # sudo pacman -S mac

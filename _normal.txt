@@ -295,8 +295,6 @@
 (PDF) MuPDF: Inst. # scoop install mupdf
 (PDF) Sioyek: Inst. # sudo pacamn -S sioyek
 (PDF) Sioyek: Inst. # scoop install sioyek
-(PDF) Stirling-PDF: Inst. # yay -S --noconfirm stirling-pdf-bin
-(PDF) Stirling-PDF: Inst. # scoop install stirling-pdf
 (PKG) bin: Inst. # scoop install bin
 (PKG) Cargo: Inst. # cargo search --registry crates-io
 (PKG) cargo-cache-ng: Inst. # cargo install -f cargo-cache-ng
@@ -308,8 +306,6 @@
 (Terminal) WezTerm: Inst. # scoop install wezterm
 (Terminal) Zellij: Inst. # sudo pacman -S zellij
 (Terminal) Zellij: Inst. # scoop install zellij
-(Terminal-Misc) SSHFS: Inst. # gsudo scoop install winfsp-np sshfs-np
-(Terminal-Misc) SSHFS: Inst. # sudo pacman -S sshfs
 (Terminal-Misc) Starship: Inst. # scoop install starship
 (Tool) bttf: Inst. # scoop install bttf
 (Tool) carl: Inst. # cargo install --force -f carl
@@ -329,15 +325,12 @@
 (Tool-Disk) dua: Inst. # scoop install dua
 (Tool-Log) Tailscale: Inst. # gsudo scoop install tailscale
 (Tool-Log) Tailscale: Inst. # sudo pacman -S tailscale
-(Tool-Monitor) NeoHtop: Inst. # scoop install neohtop
 (Tool-Monitor) Pik: Inst. # scoop install pik
 (Tool-Network) doggo: Inst. # yay -S --noconfirm doggo-bin
 (Tool-Network) doggo: Inst. # scoop install doggo
 (Tool-Network) Nmap: Inst. # scoop install nmap
 (Tool-Network) Nmap: Inst. # %SCOOP%\apps\nmap\current\npcap.exe
 (Tool-Network) Numa: Inst. # scoop install numa
-(Tool-OCR) Flameshot: Inst. # sudo pacman -S flameshot
-(Tool-OCR) Flameshot: Inst. # scoop install flameshot
 (Tool-Paste) CopyQ: Inst. # scoop install copyq
 (Tool-Record) OBS Studio: Inst. # scoop install obs-studio
 (Tool-Rename) Flut Renamer: Inst. # scoop install flut-renamer
@@ -378,8 +371,6 @@
 (Util-Navigate) warp-wd: Inst. # scoop install pile/warp-wd
 (Util-Navigate) zoxide: Inst. # sudo pacman -S zoxide
 (Util-Navigate) zoxide: Inst. # scoop install zoxide
-(Util-Process) mprocs: Inst. # yay -S --noconfirm mprocs-bin
-(Util-Process) mprocs: Inst. # scoop install mprocs
 (View) bat: Inst. # sudo pacman -S bat
 (View) bat: Inst. # scoop install bat
 (View) chafa: Inst. # sudo pacman -S chafa
@@ -438,16 +429,12 @@
 [Windows] SD Memory Card Formatter: Inst. # scoop install sd-card-formatter
 [Windows] Servy: Inst. # scoop install servy
 [Windows] ShellExView: Inst. # scoop install https://raw.githubusercontent.com/kodybrown/scoop-nirsoft/refs/heads/master/bucket/shellexview.json
-[Windows] SilentCMD: Inst. # scoop install silentcmd
 [Windows] Snoretoast: Inst. # scoop install snoretoast
-[Windows] SSHFS-Win Manager: Inst. # scoop install sshfs-win-manager
 [Windows] SumatraPDF Reader: Inst. # scoop install sumatrapdf-installer
 [Windows] SVG Viewer Extension for Windows Explorer: Inst. # scoop install svg-explorer-extension-np
 [Windows] Visual Studio Locator: Depend. # scoop install vswhere
 [Windows] WinMerge: Inst. # scoop install winmerge
 [Windows] WinMerge: Conf. # Create a shortcut for WinMergeU.exe on %APPDATA%\Microsoft\Windows\SendTo\WinMergeU.lnk
-[Windows] WinSCP: Inst. # scoop install winscp
-[Windows] WinSSHTerm: Inst. # scoop install winsshterm putty winscp vcxsrv
 [Windows] Microsoft Store: Inst. # AV1 Video Extension
 [Windows] Microsoft Store: Inst. # VP9 Video Extension
 [Windows] Microsoft Store: Inst. # Raw Image Extension

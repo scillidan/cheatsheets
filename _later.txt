@@ -21,7 +21,6 @@
 (Data) sqlmux: Inst. # scoop install sqlmux
 (Data) TOON: Inst. # bun add -g @toon-format/cli@latest
 (Dev) Config File Validator: Inst. # scoop install config-file-validator
-(Dev) dum: Inst. # scoop install dum
 (Dev) kondo: Inst. # scoop install kondo
 (Dev) mise-en-place: Inst. # scoop install mise
 (Dev) npkill: Inst. # bun add -g npkill@latest
@@ -45,7 +44,6 @@
 (Git) chezmoi: Inst. # scoop install chezmoi
 (Git-Commit) Cocogitto: Inst. # scoop install cocogitto
 (Git-Commit) cz-git: Inst. # bun add -g czg
-(Git-Forge) glab-tui: Inst. # scoop install glab-tui
 (Git-History) git-igitt: Inst. # scoop install git-igitt
 (Git-History) git-knife: Inst. # scoop install git-knife
 (Git-Hook) hk: Inst. # scoop install hk
@@ -100,9 +98,9 @@
 (LLM) Tabby AI assistant: Inst. # scoop install tabby-agent-cuda
 (LLM-Ex) Plannotator: Inst. # scoop install plannotator
 (PDF) PDF ToC: Inst. # uv tool install -U pdf-toc
-(Server) goshs: Inst. # scoop install goshs
 (Terminal) Reach: Inst. # scoop install reach
-(Terminal) sshs: Inst. # scoop install sshs
+(Terminal-Misc) sshs: Inst. # scoop install sshs
+(Terminal-Misc) termscp: Inst. # scoop install termscp
 (Tool) QEMU: Inst. # scoop install qemu
 (Tool-Clean) Pinkbin: Inst. # scoop install pinkbin
 (Tool-Clean) rmlint: Inst. # scoop install rmlint
