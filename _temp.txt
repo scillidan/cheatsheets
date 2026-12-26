@@ -25,6 +25,7 @@
 (Git-PreCommit) prek: Inst. # scoop install prek
 (Git-Security) git-credential-oauth: Inst. # scoop install git-credential-oauth
 (Image) split-manga-pages: Inst. # uv tool install -U split_manga_pages
+(LLM) Craft Anything: Inst. # scoop install craft-anything
 (LLM-Ex) CodeGraph: Inst. # bun add -g @colbymchenry/codegraph@latest
 (LLM-Ex) CodeGraph: Conf. # codegraph init -i
 (Terminal-Misc) goshs: Inst. # scoop install goshs
