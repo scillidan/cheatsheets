@@ -1,0 +1,2 @@
+(Tool-Network) Slumber: Inst. # scoop install slumber
+(Tool-Network) wuzz: Inst. # scoop install wuzz

@@ -16,10 +16,15 @@
 (Data) jqp: Inst. # scoop install jqp
 (Data) Lazysql: Inst. # scoop install lazysql
 (Data) rainfrog: Inst. # scoop install rainfrog
+(Data) Tidy Viewer (tv): Inst. # cargo install --force -f tidy-viewer
+(Data) xan: Inst. # sudo pacman -S xan
+(Data) xan: Inst. # scoop install xan
 (Depend) libqrencode: Inst. # scoop install qrencode
 (Dev) fzf-make: Inst. # yay -S --noconfirm fzf-make
 (Dev) fzf-make: Inst. # cargo +1.90.0 install --git https://github.com/kyu08/fzf-make
 (Dev) Gaze: Inst. # bin install github.com/wtetsu/gaze gaze.exe
+(Dev) mold: Inst. # scoop install mold
+(Dev-Game) Godots: Inst. # scoop install godots
 (Dev-API) ATAC: Inst. # scoop install atac
 (Dev-API) Yaak: Inst. # scoop install yaak
 (Dev-Web) deputui: Inst. # bun add --registry https://npmreg.proxy.ustclug.org -g deputui
@@ -29,20 +34,21 @@
 (Dev-Web) faviator: Inst. # bun add -g faviator@latest
 (Dev-Web) Favocon: Inst. # cargo isntall favocon
 (Diff) Codiff: Inst. # scoop install codiff
+(Diff) diffnav: Inst. # scoop install diffnav
+(Diff) diffnav: Inst. # git diff | diffnav
 (Diff) diffsitter: Inst. # scoop install diffsitter
-(Diff) difftastic: Inst. # scoop install difftastic
 (Diff) diffyml: Inst. # go install github.com/szhekpisov/diffyml@latest
 (Diff) giff: Inst. # scoop install giff
 (Diff) Riff: Inst. # scoop install riff
+(Diff) tuicr: Inst. # scoop install tuicr
 (Docker) dtop: Inst. # cargo install --force dtop
 (Docker) layerx: Inst. # bin install github.com/deveshctl/layerx layerx.exe
 (Docker) lazytilt: Inst. # go install github.com/tdi/lazytilt@latest
 (Document) Bibiman: Inst. # cargo install --force -f bibiman
 (Document) Doxygen: Inst. # scoop install doxygen
 (Document) Kiwix Serve: Inst. # scoop install pile/kiwix-server
-(Document) tldr: Inst. # sudo pacman tldr
-(Document) tldr: Inst. # scoop install tldr
 (Document) zim-tools: Inst. # scoop install pile/zim-tools
+(Edit) cloc: Inst. # scoop install cloc
 (Image) Komga: Inst. # scoop install komga
 (Image) Czkawka: Inst. # scoop install czkawka-gui
 (Image-Editor) Darktable: Inst. # sudo pacman -S darktable
@@ -95,6 +101,16 @@
 (Git) pro: Inst. # scoop install pile/pro
 (Git) grut: Inst. # scoop install pile/grut
 (Git) Serie: Inst. # cargo install --force -f --locked serie
+(Git-Forge) Git Extensions: Inst. # scoop install gitextensions
+(Git-Forge) Git Extensions: Inst. # yay -S --noconfirm gitextensions
+(Git-Forge) Github Desktop: Inst. # scoop install github
+(Git-Forge) Gitify: Inst. # scoop install gitify
+(Git-Forge) Gitify: Inst. # yay -S --noconfirm gitify-bin
+(Git-Forge) SourceGit: Inst. # scoop install sourcegit
+(Git-Ignore) gitnr: Inst. # scoop install pile/gitnr
+(Git-PreCommit) no-mistakes: Inst. # scoop install no-mistakes
+(Git-PreCommit) no-mistakes: Env. # NO_MISTAKES_TELEMETRY=0
+(Git-PreCommit) no-mistakes: Conf. # no-mistakes init
 (Git-PreCommit) pre-commit: Inst. # uv tool install -U pre-commit
 (Git-PreCommit) pre-commit: Conf. # pre-commit install
 (Image) ASCII Silhouettify: Inst. # bun add -g ascii-silhouettify@latest
@@ -153,6 +169,7 @@
 (LLM-MCP) HAPI: Inst. # scoop install hapi
 (LLM-MCP) MCP Server for WinDbg Crash Analysis: Inst. # uv tool install -U mcp-windbg
 (LLM-MCP) OfficeCLI: Inst. # scoop install officecli
+(Media) XMedia Recode: Inst. # scoop install xmedia-recode
 (Minify) clean-css: Inst. # sudo pacman -S nodejs-clean-css nodejs-clean-css-cli
 (Minify) clean-css: Inst. # bun add -g clean-css clean-css-cli@latest
 (Minify) HTML Minifier Next: Inst. # bun add -g html-minifier-next@latest
@@ -162,6 +179,7 @@
 (Minify) terser: Inst. # sudo pacman -S terser
 (Minify) terser: Inst. # bun add -g terser@latest
 (Minify) UglifyJS: Inst. # bun add -g uglify-js@latest
+(Model-Tool) Handy: Inst. # scoop install handy
 (Music) cliamp: Inst. # sudo pacman -S alsa-lib && yay -S --noconfirm cliamp
 (Music) cliamp: Inst. # scoop install cliamp
 (Music) ZonyLrcToolsX: Inst. # scoop install pile/zonylrctoolsx
@@ -196,7 +214,9 @@
 (Tool) pom-tool: Inst. # bun add -g pom-tool@latest
 (Tool) port-kill: Inst. # scoop install port-kill-console
 (Tool) Qalculate!: Inst. # scoop install qalculate
+(Tool) Snow Shot: Inst. # scoop install snowshot
 (Tool-Record) obs-cmd: Inst. # scoop install obs-cmd
+(Tool-Record) Recordly: Inst. # scoop install recordly
 (Tool-Backup) Kopia: Inst. # scoop install kopia kopiaui
 (Tool-Control) Barrier: Inst. # gsudo scoop install barrier-np
 (Tool-Control) Input Leap: Inst. # sudo pacman -S input-leap
@@ -233,6 +253,9 @@
 (Tool-Sync) syncthing: Inst. # scoop install syncthing
 (Tool-Sync) Unison: Inst. # scoop install unison
 (Tool-Sync) Unison: Conf. # subl %USERPROFILE%\.unison\<profile>.prf
+(Util-View) dawn: Inst. # scoop install pile/dawne
+(Util-View) hexyl: Inst. # scoop install hexyl
+(Util-View) mdterm: Inst. # scoop install pile/mdterm
 (Util) rip2: Inst. # scoop install rip
 (Util) Untree: Inst. # bin install github.com/codeinred/untree untree.exe
 (Video) glslViewer: Inst. # scoop install glslviewer
@@ -249,8 +272,6 @@
 (Video) vcsi: Inst. # uv tool install -U vcsi
 (Video) video-compare: Inst. # scoop install video-compare
 (Video) video-to-ascii: Inst. # uv tool install -U video-to-ascii
-(View) dawn: Inst. # scoop install pile/dawne
-(View) mdterm: Inst. # scoop install pile/mdterm
 (Viewer) Markview: Inst. # scoop install markview
 (Viewer) qView: Inst. # yay -S --noconfirm qview-bin
 (Viewer) qView: Inst. # scoop install qview
@@ -260,12 +281,18 @@
 [Windows] Bulk Rename Command: Inst. # scoop install bulk-rename-command
 [Windows] Bulk Rename Utility: Inst. # scoop install bulk-rename-utility
 [Windows] Caffeine: Inst. # scoop install caffeine
+[Windows] Carnac: Inst. # scoop install carnac
 [Windows] CenterTaskbar: Inst. # scoop install centertaskbar
+[Windows] ConEmu: Inst. # scoop install conemu
 [Windows] CPU-Z: Inst. # scoop install cpu-z
+[Windows] Cygwin: Inst. # scoop install cygwin
+[Windows] Cygwin: Conf. # apt-cyg install gcc-core gcc-g++ make automake autoconf libtool pkg-config
 [Windows] DeskPins: Inst. # scoop install deskpins
 [Windows] Ditto: Inst. # scoop install ditto
 [Windows] dnGrep: Inst. # scoop install dngrep
+[Windows] EarTrumpet: Inst. # scoop install eartrumpet
 [Windows] GPU-Z: Inst. # scoop install gpu-z
+[Windows] HiBit Uninstaller: Inst. # scoop install hibit-uninstaller
 [Windows] HostsFileEditor: Inst. # scoop install hosts-file-editor
 [Windows] Hotkey Detective: Inst. # scoop install hotkey-detective
 [Windows] IrfanView: Inst. # scoop install irfanview
@@ -274,6 +301,7 @@
 [Windows] Link Shell Extension: Inst. # gsudo scoop install link-shell-extension-np
 [Windows] Magpie: Inst. # scoop install magpie
 [Windows] Mp3tag: Inst. # scoop install mp3tag
+[Windows] NohBoard: Inst. # scoop install nohboard
 [Windows] Open Shell: Inst. # gsudo scoop install open-shell-np
 [Windows] QuickSwitch: Inst. # scoop install pile/quickswitch
 [Windows] rbenv for Windows: Inst. # scoop install pile/rbenv
@@ -284,18 +312,24 @@
 [Windows] SilentCMD: Inst. # scoop install silentcmd
 [Windows] Sizer: Inst. # scoop install pile/sizer
 [Windows] SmartTaskbar: Inst. # scoop install smarttaskbar
+[Windows] Snoretoast: Inst. # scoop install snoretoast
 [Windows] SSHFS-Win Manager: Inst. # scoop install sshfs-win-manager
 [Windows] StaxRip: Inst. # scoop install staxrip
 [Windows] SyncTrayzor: Inst. # scoop install synctrayzor
 [Windows] T-Clock: Inst. # scoop install t-clock
 [Windows] Text Grab: Inst. # scoop install text-grab
+[Windows] TrayWeather: Inst. # scoop install trayweather
+[Windows] Twinkle Tray: Inst. # scoop install twinkle-tray
 [Windows] Virtual Desktop Manager: Inst. # scoop install pile/virgo-fork
 [Windows] wcap: Inst. # scoop install wcap
+[Windows] whkd: Inst. # scoop install whkd
+[Windows] UniExtract2: Inst. # scoop install uniextract2
 [Windows] Win10_BrightnessSlider: Inst. # scoop install win10_brightnessslider
 [Windows] WinCDEmu: Inst. # scoop install wincdemu
 [Windows] Window Switcher: Inst. # scoop install window-switcher
 [Windows] WinSCP: Inst. # scoop install winscp
 [Windows] WinSSHTerm: Inst. # scoop install winsshterm putty winscp vcxsrv
+[Windows] WSL Dashboard: Inst. # scoop install wsl-dashboard
 
 
 [Arch] Flacon: Inst. # sudo pacman -S mac

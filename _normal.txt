@@ -1,20 +1,28 @@
+(Browse) eilmeldung: Inst. # scoop install eilmeldung
 (Browse) links: Inst. # sudo pacman -S links
 (Browse) links: Inst. # scoop install links
+(Browse) matcha: Inst. # scoop install matcha
 (Browse) qutebrowser: Inst. # scoop install qutebrowser
 (Browse) qutebrowser: Conf. # uv tool install --with adblock --force qutebrowser
 (Browse) reader: Inst. # sudo pacman -S reader
 (Browse) reader: Inst. # scoop install pile/reader
 (Browse) Thunderbird: Inst. # sudo pacman -S thunderbird thunderbird-i18n-zh-cn
 (Browse) Thunderbird: Inst. # scoop install thunderbird
+(Code) Sloc Cloc and Code (scc): Inst. # scoop install scc
 (Data) csvlens: Inst. # scoop install csvlens
 (Data) f(x): Inst. # scoop install fx
 (Data) jq: Inst. # scoop install jq
+(Dev) dum: Inst. # scoop install dum
 (Dev) editorconfig-checker: Inst. # scoop install editorconfig-checker
 (Dev) just: Inst. # scoop install just
 (Dev) typst: Inst. # scoop install typst
 (Dev-API) Resterm: Inst. # scoop install resterm
+(Dev-Clean) kondo: Inst. # scoop install kondo
+(Dev-Clean) npkill: Inst. # bun add -g npkill@latest
 (Dev-Web) Hugo: Inst. # scoop install hugo-extended
+(Dev-Web) Live Server: Inst. # bun add -g live-server@latest
 (Dev-Web) Rum: Inst. # scoop install pile/rum
+(Dev-Web) Wappalyzer Next: Inst. # uv tool install -U wappalyzer
 (Depend) CA certificate: Inst. # scoop install cacert
 (Depend) CMake: Inst. # scoop install cmake
 (Depend) curl : Inst. # sudo pacman -S curl
@@ -85,10 +93,11 @@
 (Depend-Image) ImageMagick: Inst. # sudo pacman -S imagemagick
 (Depend-Image) ImageMagick: Inst. # scoop install imagemagick
 (Depend-Image) libwebp: Inst. # scoop install libwebp
-(Document) doc2dash: Inst. # uv tool install -U doc2dash
 (Document) GoldenDict: Inst. # sudo pacman -S goldendict
 (Document) GoldenDict: Inst. # yay -S --noconfirm goldendict-git
 (Document) GoldenDict: Inst. # scoop install goldendict
+(Document) sdcv: Inst. # sudo pacman -S sdcv
+(Document) sdcv: Inst. # scoop install pile/sdcv
 (Document) tlrc: Inst. # scoop install tlrc
 (Document) tlrc: Inst. # yay -S --noconfirm tlrc-bin
 (Document) tlrc: Conf. # tldr -u
@@ -101,19 +110,18 @@
 (Diff) delta: Conf. # git config --global interactive.diffFilter 'delta --color-only'
 (Diff) delta: Conf. # git config --global delta.navigate true
 (Diff) delta: Conf. # git config --global merge.conflictStyle zdiff3
+(Diff) hunk: Inst. # scoop install hunk
 (Data) Tabiew: Inst. # scoop install tabiew
 (Data) Tennis: Inst. # scoop install tennis
-(Data) xan: Inst. # sudo pacman -S xan
-(Data) xan: Inst. # scoop install xan
 (Data) yq: Inst. # sudo pacman -S yq
 (Data) yq: Inst. # scoop install yq
-(Edit) cloc: Inst. # scoop install cloc
 (Edit) Go OpenCC: Inst. # go install -v github.com/razonyang/gopencc@latest
 (Edit) rgx: Inst. # scoop install pile/rgx
 (Edit) sd: Inst. # sudo pacman -S sd
 (Edit) sd: Inst. # scoop install sd
 (Editor) Sublime Text: Inst. # sudo pacman -S sublime-text
 (Editor) Sublime Text: Inst. # scoop install sublime-text
+(Editor) Neovide: Inst. # scoop install neovide
 (Editor) Neovim: Inst. # sudo pacman -S neovim
 (Editor) Neovim: Inst. # scoop insatll neovim
 (Editor) Neovim: Conf. # scoop install tree-sitter
@@ -121,43 +129,43 @@
 (Editor) Neovim: Ex. # uv tool install -U neovim-remote
 (Editor) Vim: Inst. # sudo pacman -S vim
 (Editor) Vim: Inst. # scoop install vim
-(Explor) Double Commander: Inst. # scoop install doublecmd
-(Explor) Yazi: Inst. # sudo pacman -S yazi
-(Explor) Yazi: Inst. # scoop install yazi
-(Explor) Yazi: Conf. # mkdir ~/.config/yazi
-(Explor) Yazi: Conf. # mkdir %AppData%\yazi\config
-(Explor) Yazi: Ex. # ya pkg add gosxrgxx/flexoki-dark
-(Explor) Yazi: Ex. # ya pkg add gosxrgxx/flexoki-light
-(Explor) Yazi: Ex. # ya pkg add MasouShizuka/close-and-restore-tab
-(Explor) Yazi: Ex. # ya pkg add terrakok/split-tabs
-(Explor) Yazi: Ex. # ya pkg add Geronfir/bifold
-(Explor) Yazi: Ex. # ya pkg add yazi-rs/plugins:toggle-pane
-(Explor) Yazi: Ex. # ya pkg add leduckhc/responsive-layout
-(Explor) Yazi: Ex. # ya pkg add XYenon/clipboard
-(Explor) Yazi: Ex. # ya pkg add qwjyh/relative-path
-(Explor) Yazi: Ex. # ya pkg add AnirudhG07/plugins-yazi:copy-file-contents
-(Explor) Yazi: Ex. # ya pkg add ourongxing/fast-enter
-(Explor) Yazi: Ex. # ya pkg add TransientError/sticky-filter
-(Explor) Yazi: Ex. # ya pkg add masaki39/fd-fzf
-(Explor) Yazi: Ex. # ya pkg add WindustH/clipboard-jump
-(Explor) Yazi: Ex. # ya pkg add mihem/zoxide-add
-(Explor) Yazi: Ex. # ya pkg add dedukun/bookmarks
-(Explor) Yazi: Ex. # ya pkg add KKV9/compress
-(Explor) Yazi: Ex. # ya pkg add AnirudhG07/custom-shell
-(Explor) Yazi: Ex. # ya pkg add Lil-Dank/lazygit
-(Explor) Yazi: Ex. # ya pkg add WindustH/makelink
-(Explor) Yazi: Ex. # ya pkg add Ape/open-with-cmd
-(Explor) Yazi: Ex. # ya pkg add ahkohd/eza-preview
-(Explor) Yazi: Ex. # ya pkg add ThomasVanRiel/repo-status
-(Explor) Yazi: Ex. # ya pkg add yazi-rs/plugins:git
-(Explor) Yazi: Ex. # ya pkg add yazi-rs/plugins:piper
-(Explor) Yazi: Ex. # ya pkg add boydaihungst/mediainfo
-(Explor) Yazi: Ex. # ya pkg add fdkevin0/raw-preview
-(Explor) Yazi: Ex. # ya pkg add pakhromov/to-pdf-preview
-(Explor) Yazi: Ex. # ya pkg add AminurAlam/yazi-plugins:preview-typst
-(Explor) Yazi: Ex. # ya pkg add kirasok/epub-preview
-(Explor) Yazi: Ex. # ya pkg add AminurAlam/yazi-plugins:font-sample
-(Explor) Yazi: Ex. # ya pkg add DervexDev/f3d
+(Explore) Double Commander: Inst. # scoop install doublecmd
+(Explore) Yazi: Inst. # sudo pacman -S yazi
+(Explore) Yazi: Inst. # scoop install yazi
+(Explore) Yazi: Conf. # mkdir ~/.config/yazi
+(Explore) Yazi: Conf. # mkdir %AppData%\yazi\config
+(Explore) Yazi: Ex. # ya pkg add gosxrgxx/flexoki-dark
+(Explore) Yazi: Ex. # ya pkg add gosxrgxx/flexoki-light
+(Explore) Yazi: Ex. # ya pkg add MasouShizuka/close-and-restore-tab
+(Explore) Yazi: Ex. # ya pkg add terrakok/split-tabs
+(Explore) Yazi: Ex. # ya pkg add Geronfir/bifold
+(Explore) Yazi: Ex. # ya pkg add yazi-rs/plugins:toggle-pane
+(Explore) Yazi: Ex. # ya pkg add leduckhc/responsive-layout
+(Explore) Yazi: Ex. # ya pkg add XYenon/clipboard
+(Explore) Yazi: Ex. # ya pkg add qwjyh/relative-path
+(Explore) Yazi: Ex. # ya pkg add AnirudhG07/plugins-yazi:copy-file-contents
+(Explore) Yazi: Ex. # ya pkg add ourongxing/fast-enter
+(Explore) Yazi: Ex. # ya pkg add TransientError/sticky-filter
+(Explore) Yazi: Ex. # ya pkg add masaki39/fd-fzf
+(Explore) Yazi: Ex. # ya pkg add WindustH/clipboard-jump
+(Explore) Yazi: Ex. # ya pkg add mihem/zoxide-add
+(Explore) Yazi: Ex. # ya pkg add dedukun/bookmarks
+(Explore) Yazi: Ex. # ya pkg add KKV9/compress
+(Explore) Yazi: Ex. # ya pkg add AnirudhG07/custom-shell
+(Explore) Yazi: Ex. # ya pkg add Lil-Dank/lazygit
+(Explore) Yazi: Ex. # ya pkg add WindustH/makelink
+(Explore) Yazi: Ex. # ya pkg add Ape/open-with-cmd
+(Explore) Yazi: Ex. # ya pkg add ahkohd/eza-preview
+(Explore) Yazi: Ex. # ya pkg add ThomasVanRiel/repo-status
+(Explore) Yazi: Ex. # ya pkg add yazi-rs/plugins:git
+(Explore) Yazi: Ex. # ya pkg add yazi-rs/plugins:piper
+(Explore) Yazi: Ex. # ya pkg add boydaihungst/mediainfo
+(Explore) Yazi: Ex. # ya pkg add fdkevin0/raw-preview
+(Explore) Yazi: Ex. # ya pkg add pakhromov/to-pdf-preview
+(Explore) Yazi: Ex. # ya pkg add AminurAlam/yazi-plugins:preview-typst
+(Explore) Yazi: Ex. # ya pkg add kirasok/epub-preview
+(Explore) Yazi: Ex. # ya pkg add AminurAlam/yazi-plugins:font-sample
+(Explore) Yazi: Ex. # ya pkg add DervexDev/f3d
 (Font) LXGW Wenkai GB: Inst. # scoop install fonts/LXGW-Wenkai-GB fonts/LXGW-Wenkai-Mono fonts/LXGW-Wenkai-Mono-TC
 (Font) Monaspace: Inst. # scoop install fonts/Monaspace-Argon-NF
 (Font) Sarasa Term SC Nerd: Inst. # scoop install fonts/Sarasa-Term-SC-Nerd
@@ -189,8 +197,10 @@
 (Git) git-open: Inst. # scoop install git-open
 (Git) git-sync: Inst. # scoop install scripts/git-sync
 (Git) git-sync: Conf. # git config --bool branch.main.sync true
+(Git) gitoxide: Inst. # scoop install gitoxide
 (Git) lazygit: Inst. # sudo pacman -S lazygit
 (Git) lazygit: Inst. # scoop install lazygit
+(Git) ugit: Inst. # scoop install ugit
 (Github CLI) gh-notify: Inst. # scoop install scripts/gh-notify
 (Github CLI) gh-tidy: Inst. # scoop install scripts/gh-tidy
 (Git-Changelog) git-cliff: Inst. # scoop install git-cliff
@@ -205,7 +215,6 @@
 (Git-Forge) GitHub CLI: Env. # GH_CONFIG_DIR=%USERPROFILE%\.config\gh
 (Git-Forge) GitHub CLI: Conf. # gh auth login
 (Git-History) git-filter-repo: Inst. # scoop install git-filter-repo
-(Git-Ignore) gitnr: Inst. # scoop install pile/gitnr
 (Git-Multi) gfold: Inst. # scoop install gfold
 (Git-Multi) mgitstatus: Inst. # yay -S --noconfirm multi-git-status
 (Git-Multi) mgitstatus: Inst. # scoop install multi-git-status
@@ -217,6 +226,8 @@
 (Git-Security) git-crypt: Inst. # scoop install git-crypt
 (Lint) actionlint: Inst. # scoop install actionlint
 (Lint) LanguageTool: Inst. # scoop install languagetool-java
+(Lint) selene: Inst. # scoop install selene
+(Lint) ShellCheck: Inst. # scoop install shellcheck
 (Lint) Vale: Inst. # scoop install vale
 (Lint) Vale: Inst. # sudo pacman -S vale
 (Lint) zizmor: Inst. # scoop install zizmor
@@ -323,14 +334,17 @@
 (Tool-Archive) unrar: Inst. # scoop install unrar
 (Tool-Disk) dua: Inst. # sudo pacman -S dua-cli
 (Tool-Disk) dua: Inst. # scoop install dua
-(Tool-Log) Tailscale: Inst. # gsudo scoop install tailscale
-(Tool-Log) Tailscale: Inst. # sudo pacman -S tailscale
+(Tool-Hardware) Cyme: Inst. # scoop install cyme
+(Tool-Hardware) usbtree: Inst. # scoop install usbtree
 (Tool-Monitor) Pik: Inst. # scoop install pik
+(Tool-Network) dnsglobe: Inst. # scoop install dnsglobe
 (Tool-Network) doggo: Inst. # yay -S --noconfirm doggo-bin
 (Tool-Network) doggo: Inst. # scoop install doggo
 (Tool-Network) Nmap: Inst. # scoop install nmap
 (Tool-Network) Nmap: Inst. # %SCOOP%\apps\nmap\current\npcap.exe
 (Tool-Network) Numa: Inst. # scoop install numa
+(Tool-Network) Tailscale: Inst. # gsudo scoop install tailscale
+(Tool-Network) Tailscale: Inst. # sudo pacman -S tailscale
 (Tool-Paste) CopyQ: Inst. # scoop install copyq
 (Tool-Record) OBS Studio: Inst. # scoop install obs-studio
 (Tool-Rename) Flut Renamer: Inst. # scoop install flut-renamer
@@ -347,7 +361,10 @@
 (Tool-Transmit) LocalSend: Inst. # scoop install localsend
 (Util) cpr: Inst. # scoop install cpr
 (Util) echo-cli: Inst. # bun add -g echo-cli@latest
+(Util) Fastfetch: Inst. # sudo pacman -S fastfetch
+(Util) Fastfetch: Inst. # scoop install fastfetch
 (Util) has: Inst. # scoop install has
+(Util) Hash It: Inst. # scoop install pile/hashit
 (Util) open-cli: Inst. # bun add -g open-cli@latest
 (Util) trashy: Inst. # yay -S --noconfirm trashy-bin
 (Util) trashy: Inst. # scoop install trashy
@@ -366,22 +383,19 @@
 (Util-Find) fzf: Inst. # scoop install fzf
 (Util-Find) ripgrep: Inst. # sudo pacman -S ripgrep ripgrep-all
 (Util-Find) ripgrep: Inst. # scoop install ripgrep rga
+(Util-Log) tailspin: Inst. # scoop install tailspin
 (Util-Navigate) tere: Inst. # sudo pacman install tere
 (Util-Navigate) tere: Inst. # scoop install tere
 (Util-Navigate) warp-wd: Inst. # scoop install pile/warp-wd
 (Util-Navigate) zoxide: Inst. # sudo pacman -S zoxide
 (Util-Navigate) zoxide: Inst. # scoop install zoxide
-(View) bat: Inst. # sudo pacman -S bat
-(View) bat: Inst. # scoop install bat
-(View) chafa: Inst. # sudo pacman -S chafa
-(View) chafa: Inst. # scoop install chafa
-(View) eza: Inst. # sudo pacman -S eza
-(View) eza: Inst. # scoop install eza
-(View) Fastfetch: Inst. # sudo pacman -S fastfetch
-(View) Fastfetch: Inst. # scoop install fastfetch
-(View) Hash It: Inst. # scoop install pile/hashit
-(View) Less: Inst. # scoop install less
-(View) tailspin: Inst. # scoop install tailspin
+(Util-View) bat: Inst. # sudo pacman -S bat
+(Util-View) bat: Inst. # scoop install bat
+(Util-View) chafa: Inst. # sudo pacman -S chafa
+(Util-View) chafa: Inst. # scoop install chafa
+(Util-View) eza: Inst. # sudo pacman -S eza
+(Util-View) eza: Inst. # scoop install eza
+(Util-View) Less: Inst. # scoop install less
 (Viewer) Inlyne: Inst. # scoop install inlyne
 (Viewer) ImageGlass: Inst. # scoop install imageglass
 (Viewer) ExifGlass: Inst. # scoop install exifglass
@@ -398,7 +412,6 @@
 [Windows] DarkThumbs: Inst. #
 [Windows] Icaros: Inst. # gsudo scoop install icaros-np
 [Windows] DirX: Inst. # bin install github.com/chrisant996/dirx	dirx.exe
-[Windows] EarTrumpet: Inst. # scoop install eartrumpet
 [Windows] Everything: Inst. # scoop install everything
 [Windows] Geek Uninstaller: Inst. # scoop install geekuninstaller
 [Windows] git: Conf. # git config --global core.autocrlf true
@@ -429,7 +442,6 @@
 [Windows] SD Memory Card Formatter: Inst. # scoop install sd-card-formatter
 [Windows] Servy: Inst. # scoop install servy
 [Windows] ShellExView: Inst. # scoop install https://raw.githubusercontent.com/kodybrown/scoop-nirsoft/refs/heads/master/bucket/shellexview.json
-[Windows] Snoretoast: Inst. # scoop install snoretoast
 [Windows] SumatraPDF Reader: Inst. # scoop install sumatrapdf-installer
 [Windows] SVG Viewer Extension for Windows Explorer: Inst. # scoop install svg-explorer-extension-np
 [Windows] Visual Studio Locator: Depend. # scoop install vswhere

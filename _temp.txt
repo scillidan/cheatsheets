@@ -5,56 +5,47 @@
 (Browse) Vieb: Inst. # scoop install vieb
 (Code) code-minimap: Inst. # scoop install code-minimap
 (Data) mq: Inst. # scoop install mq
-(Data) Tidy Viewer (tv): Inst. # cargo install --force -f tidy-viewer
 (Data) datui: Inst. # bin install github.com/derekwisong/datui datui.exe
 (Dev) iii: Inst. # scoop install iii
 (Dev) mr boxington: Inst. # scoop install mr-boxington
 (Dev) Maestro: Inst. # scoop install maestro
-(Dev) mold: Inst. # scoop install mold
-(Dev-Game) Godots: Inst. # scoop install godots
 (Dev-Hardware) probe-rs: Inst. # scoop install probe-rs
 (Dev-Security) Strix: Inst. # scoop install strix
 (Dev-Security) Vigolium: Inst. # scoop install vigolium
 (Docker) Grype: Inst. # scoop install grype
 (Edit) mdq: Inst. # scoop install mdq
 (Edit) SAD!: Inst. # scoop install sad
-(Git-Forge) Git Extensions: Inst. # scoop install gitextensions
-(Git-Forge) Git Extensions: Inst. # yay -S --noconfirm gitextensions
+(Git-Commit) cz-git: Inst. # bun add -g czg
 (Git-Forge) gitas: Inst. # scoop install gitas
-(Git-Forge) Github Desktop: Inst. # scoop install github
-(Git-Forge) Gitify: Inst. # scoop install gitify
-(Git-Forge) Gitify: Inst. # yay -S --noconfirm gitify-bin
 (Git-Forge) GitLab CLI: Inst. # scoop install glab
 (Git-Forge) glab-tui: Inst. # scoop install glab-tui
-(Git-Forge) SourceGit: Inst. # scoop install sourcegit
+(Git-History) git-pkgs: Inst. # scoop install git-pkgs
+(Git-Ignore) gig: Inst. # scoop install gig
+(Git-Issue) git-bug: Inst. # scoop install git-bug
+(Git-PreCommit) prek: Inst. # scoop install prek
+(Git-Security) git-credential-oauth: Inst. # scoop install git-credential-oauth
 (Image) split-manga-pages: Inst. # uv tool install -U split_manga_pages
 (LLM-Ex) CodeGraph: Inst. # bun add -g @colbymchenry/codegraph@latest
 (LLM-Ex) CodeGraph: Conf. # codegraph init -i
-(Media) XMedia Recode: Inst. # scoop install xmedia-recode
-(Model-Tool) Handy: Inst. # scoop install handy
 (Terminal-Misc) goshs: Inst. # scoop install goshs
 (Tool) ludwig: Inst. # scoop install ludwig
-(Tool) Snow Shot: Inst. # scoop install snowshot
 (Tool-Disk) MediaTester: Inst. # scoop install media-tester
+(Tool-Download) SingleFile CLI: Inst. # scoop install single-file-cli
+(Tool-Download) vsd: Inst. # scoop install vsd
+(Tool-Hardware) Binside: Inst. # scoop install binsider
 (Tool-Network) bore: Inst. # scoop install bore
 (Tool-Record) Camo: Inst. # scoop install camo-studio
 (Tool-Security) Microsandbox: Inst. # scoop install microsandbox
 (Tool-Security) smolvm: Inst. # scoop install smolvm
+(Util-Log) LNAV: Inst. # scoop install lnav
 (Util-Navigate) walk: Inst. # scoop install walk
 
 
-[Windows] Carnac: Inst. # scoop install carnac
 [Windows] Easy Context Menu: Inst. # scoop install easy-context-menu
-[Windows] HiBit Uninstaller: Inst. # scoop install hibit-uninstaller
-[Windows] NohBoard: Inst. # scoop install nohboard
 [Windows] PE-bear: Inst. # scoop install pe-bear
 [Windows] Recaps Switcher: Inst. # scoop install recaps
 [Windows] SendTo Menu Editor: Inst. # scoop install sendto-menu-editor
 [Windows] Sifty: Inst. # scoop install sifty
 [Windows] TopNotify: Inst. # scoop install topnotify
-[Windows] TrayWeather: Inst. # scoop install trayweather
-[Windows] UniExtract2: Inst. # scoop install uniextract2
 [Windows] ViDi Visual Disassembler: Inst. # scoop install vidi
-[Windows] whkd: Inst. # scoop install whkd
 [Windows] Windows-Auto-Night-Mode: Inst. # scoop install auto-dark-mode
-[Windows] WSL Dashboard: Inst. # scoop install wsl-dashboard

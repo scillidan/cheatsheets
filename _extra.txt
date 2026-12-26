@@ -3,20 +3,13 @@
 (Audio) Audacity: Inst. # sudo pacman -S audacity
 (Audio) Audacity: Inst. # scoop install audacity ffmpeg-shared
 (Audio) AudioBookConverter: Inst. # scoop install audiobookconverter
-(Browse) eilmeldung: Inst. # scoop install eilmeldung
-(Code) Sloc Cloc and Code (scc): Inst. # scoop install scc
-(Dev) dum: Inst. # scoop install dum
-(Dev) Watchman: Inst. # scoop install watchman
 (Dev-Game) godl: Inst. # scoop install pile/godl
 (Dev-Game) GodotHub: Inst. # scoop install godothub
 (Dev-Game) LÖVE: Inst. # scoop install love
-(Dev-Web) Live Server: Inst. # bun add -g live-server@latest
-(Dev-Web) Wappalyzer Next: Inst. # uv tool install -U wappalyzer
 (Depend) ISx: Inst. # scoop install isx
 (Depend) Meson: Inst. # scoop install meson
 (Depend-Media) GStreamer: Inst. # scoop install gstreamer
-(Document) sdcv: Inst. # sudo pacman -S sdcv
-(Document) sdcv: Inst. # scoop install pile/sdcv
+(Document) doc2dash: Inst. # uv tool install -U doc2dash
 (Edit) Aspell: Inst. # sudo pacman -S aspell aspell-en
 (Edit) Aspell: Inst. # scoop install aspell
 (Edit) COOK: Inst. # go install -v github.com/glitchedgitz/cook/v2/cmd/cook@latest
@@ -37,8 +30,6 @@
 (Git) git filter-repo: Inst. # uv tool install --python 3.12 -U filter-repo
 (Git) GIT quick statistics: Inst. # sudo pacman -S git-quick-stats
 (Git) GIT quick statistics: Inst. # scoop install git-quick-stats
-(Git) gitoxide: Inst. # scoop install gitoxide
-(Git) ugit: Inst. # scoop install ugit
 (Image) AutoTrace: Inst. # sudo pacman -S autotrace
 (Image) Caesium Image Compressor: Inst. # scoop install caesium-image-compressor
 (Image) CaesiumCLT: Inst. # scoop install caesium-clt
@@ -123,6 +114,8 @@
 (Tool-Disk) diskus: Inst. # scoop install diskus
 (Tool-Download) Jackett: Inst. # scoop install jackett
 (Tool-Download) Jackett: Inst. # sudo pacman -S jackett
+(Tool-Download) kage: Inst. # scoop install kage
+(Tool-Download) monolith: Inst. # scoop install monolith
 (Tool-Download) html-to-markdown: Inst. # scoop install html-to-markdown
 (Tool-Download) html2md: Inst. # scoop install html2md
 (Tool-Download) Media Downloader: Inst. # scoop install media-downloader
@@ -131,7 +124,6 @@
 (Tool-Download) sitefetch: Inst. # bun add -g sitefetch@latest
 (Tool-Download) yt-dlp: Inst. # scoop install yt-dlp
 (Tool-Download) yt-dlp: Inst. # sudo pacman -S yt-dlp
-(Tool-Hardware) usbtree: Inst. # scoop install usbtree
 (Tool-Imager) Etcher: Inst. # scoop install etcher
 (Tool-Imager) Etcher: Inst. # yay -S --noconfirm etcher-bin
 (Tool-Imager) Raspberry Pi Imager: Inst. # scoop install raspberry-pi-imager
@@ -141,13 +133,13 @@
 (Tool-Keyboard) Keyviz: Inst. # scoop install keyviz
 (Tool-Manager) HiBit Startup Manager: Inst. # scoop install hibit-startup-manager
 (Tool-Manager) InstallerClean: Inst. # scoop install installerclean
-(Tool-Network) Whosthere: Inst. # scoop install whosthere
-(Tool-Network) dnsglobe: Inst. # scoop install dnsglobe
-(Tool-Network) hostctl: Inst. # scoop install hostctl
-(Tool-Network) hostctl: Inst. # sudo pacman -S hostctl
-(Tool-Network) quien: Inst. # scoop install quien
+(Tool-Monitor) witr: Inst. # scoop install witr
 (Tool-Network) RustNet: Inst. # scoop install rustnet
-(Tool-Record) Recordly: Inst. # scoop install recordly
+(Tool-Network) Whosthere: Inst. # scoop install whosthere
+(Tool-Network) hostctl: Inst. # sudo pacman -S hostctl
+(Tool-Network) hostctl: Inst. # scoop install hostctl
+(Tool-Network) quien: Inst. # scoop install quien
+(Tool-Network) xh: Inst. # scoop install xh
 (Tool-Security) Picocrypt NG: Inst. # scoop install picocrypt-ng
 (Tool-Security) QuickSFV: Inst. # scoop install quicksfv
 (Tool-Security) VirusTotal CLI: Conf. # vt init
@@ -156,6 +148,8 @@
 (Tool-Security) andcli: Inst. # scoop install andcli
 (Tool-Sync) rsync: Inst. # scoop install cwrsync
 (Tool-Sync) rsync: Inst. # sudo pacman -S rsync
+(Util) Onefetch: Inst. # sudo pacman -S onefetch
+(Util) Onefetch: Inst. # scoop install onefetch
 (Util-Process) mprocs: Inst. # yay -S --noconfirm mprocs-bin
 (Util-Process) mprocs: Inst. # scoop install mprocs
 (Video) HandBrake: Inst. # sudo pacman -S handbrake handbrake-cli
@@ -167,9 +161,6 @@
 (Video) vimg: Inst. # scoop install pile/vimg
 (Video-Editor) Kdenlive: Inst. # sudo pacman -S kdenlive
 (Video-Editor) Kdenlive: Inst. # scoop install kdenlive
-(View) hexyl: Inst. # scoop install hexyl
-(View) Onefetch: Inst. # sudo pacman -S onefetch
-(View) Onefetch: Inst. # scoop install onefetch
 (Viewer) YACReader: Inst. # scoop install yacreader
 
 
@@ -184,16 +175,12 @@
 [Arch] xone: Inst. # yay -S --noconfirm xone-dkms-git xone-dongle-firmware
 
 
-[Windows] ConEmu: Inst. # scoop install conemu
 [Windows] Cjam: Inst. # scoop install pilecjam
-[Windows] Cygwin: Inst. # scoop install cygwin
-[Windows] Cygwin: Conf. # apt-cyg install gcc-core gcc-g++ make automake autoconf libtool pkg-config
 [Windows] Device Cleanup: Inst. # scoop install device-cleanup
 [Windows] Driver Store Explorer: Inst. # scoop install driverstoreexplorer
 [Windows] Microsoft Activation Scripts: Inst. # gh download massgravel/Microsoft-Activation-Scripts MAS
 [Windows] Media Player Classic: Inst. # scoop install mpc-hc-fork
 [Windows] MSEdgeRedirect: Inst. # scoop install msedgeredirect
-[Windows] Twinkle Tray: Inst. # scoop install twinkle-tray
 [Windows] VisualCppRedist AIO: Inst. # scoop install vcredist-aio
 [Windows] Windows Dual Key Remap: Inst. # scoop install dual-key-remap
 [Windows] XBox One Controller Battery Indicator: Inst. # scoop install xb1cbi
