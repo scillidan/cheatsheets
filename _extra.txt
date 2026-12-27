@@ -18,6 +18,7 @@
 (Edit) python-pinyin: Inst. # uv tool install -U pypinyin
 (Edit) pyLanguagetool: Inst. # uv tool install -w setuptools -w beautifulsoup4 -U pylanguagetool
 (Font) Ark Pixel Font: Inst. # scoop install fonts/Ark-Pixel-12px-monospaced-zh_cn
+(Font) C64 Keyboard: Inst. # scoop install fonts/C64-Keyboard
 (Font) Departure Mono: Inst. # scoop install fonts/DepartureMono
 (Font) Ioskeley Mono: Inst. # scoop install fonts/IoskeleyMono fonts/IoskeleyMono-SemiCondensed
 (Font) Intel One Mono: Inst. # scoop install fonts/Intel-One-Mono

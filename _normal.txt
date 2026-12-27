@@ -311,8 +311,9 @@
 (PKG) cargo-cache-ng: Inst. # cargo install -f cargo-cache-ng
 (PKG) eget: Inst. # scoop install eget
 (PKG) GlazePKG (gpk): Inst. # scoop install glazepkg
-(PKG) Meta Package Manager: Inst. # scoop install meta-package-manager
 (PKG) keepkit: Inst. # scoop install pile/keepkit
+(PKG) Meta Package Manager: Inst. # scoop install meta-package-manager
+(PKG) Reforge: Inst. # scoop install pile/reforge
 (Terminal) WezTerm: Inst. # sudo pacman -S wezterm
 (Terminal) WezTerm: Inst. # scoop install wezterm
 (Terminal) Zellij: Inst. # sudo pacman -S zellij
