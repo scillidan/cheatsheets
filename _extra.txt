@@ -119,7 +119,6 @@
 (Tool-Download) monolith: Inst. # scoop install monolith
 (Tool-Download) html-to-markdown: Inst. # scoop install html-to-markdown
 (Tool-Download) html2md: Inst. # scoop install html2md
-(Tool-Download) Media Downloader: Inst. # scoop install media-downloader
 (Tool-Download) Mister Download Manager: Inst. # scoop install misterdownloadmanager
 (Tool-Download) qBittorrent Enhanced Edition: Inst. # scoop install qbittorrent-enhanced
 (Tool-Download) sitefetch: Inst. # bun add -g sitefetch@latest
