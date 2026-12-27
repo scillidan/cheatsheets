@@ -66,7 +66,7 @@
 (Media) ExifTool: Inst. # scoop install exiftool
 (Media) Shutter Encoder: Inst. # scoop install shutter-encoder
 (Misc) ASCII Moon: Inst. # scoop install pile/ascii-moon
-(Misc) RunCat 365: Inst. # scoop install runcat
+(Misc) starwheel: Inst. # bun add -g starwheel@latest
 (Model-Tool) edge-tts: Inst. # uv tool install -U edge-tts
 (Model-Tool) Hex: Inst. # scoop install hex
 (Model-Tool) Koharu: Inst. # scoop install koharu
@@ -133,6 +133,7 @@
 (Tool-Keyboard) Keyviz: Inst. # scoop install keyviz
 (Tool-Manager) HiBit Startup Manager: Inst. # scoop install hibit-startup-manager
 (Tool-Manager) InstallerClean: Inst. # scoop install installerclean
+(Tool-Monitor) RunCat 365: Inst. # scoop install runcat
 (Tool-Monitor) witr: Inst. # scoop install witr
 (Tool-Network) RustNet: Inst. # scoop install rustnet
 (Tool-Network) Whosthere: Inst. # scoop install whosthere
