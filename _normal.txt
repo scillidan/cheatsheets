@@ -148,7 +148,7 @@
 (Explore) Yazi: Ex. # ya pkg add TransientError/sticky-filter
 (Explore) Yazi: Ex. # ya pkg add masaki39/fd-fzf
 (Explore) Yazi: Ex. # ya pkg add WindustH/clipboard-jump
-(Explore) Yazi: Ex. # ya pkg add mihem/zoxide-add
+(Explore) Yazi: Ex. # ya pkg add cwelsys/zjump
 (Explore) Yazi: Ex. # ya pkg add dedukun/bookmarks
 (Explore) Yazi: Ex. # ya pkg add KKV9/compress
 (Explore) Yazi: Ex. # ya pkg add AnirudhG07/custom-shell
@@ -225,6 +225,8 @@
 (Git-Security) git-crypt: Inst. # sudo pacman -S git-crypt
 (Git-Security) git-crypt: Inst. # scoop install git-crypt
 (Lint) actionlint: Inst. # scoop install actionlint
+(Lint) ESLint: Inst. # bun add -g eslint@latest
+(Lint) Stylelint: Inst. # bun add -g stylelint@latest
 (Lint) LanguageTool: Inst. # scoop install languagetool-java
 (Lint) selene: Inst. # scoop install selene
 (Lint) ShellCheck: Inst. # scoop install shellcheck
@@ -288,17 +290,16 @@
 (LLM-MCP) cq: Conf. # cq install --target opencode
 (LLM-MCP) fff: Inst. # scoop install fff
 (LSP) Bash Language Server: Inst. # bun add -g bash-language-server@latest
-(LSP) HTML/CSS/JSON/ESLint language servers: Inst. # bun add -g vscode-langservers-extracted@latest
 (LSP) Harper: Inst. # scoop install harper
-(LSP) Marksman: Inst. # scoop install marksman
-(LSP) Tinymist: Inst. # sudo pacman -S tinymist
-(LSP) Tinymist: Inst. # scoop install tinymist
 (LSP) lua-language-server: Inst. # sudo pacman -S lua-language-server
 (LSP) lua-language-server: Inst. # scoop install lua-language-server
+(LSP) Marksman: Inst. # scoop install marksman
 (LSP) Pyright: Inst. # sudo pacman -S pyright
 (LSP) Pyright: Inst. # bun add -g pyright@latest
 (LSP) textab: Inst. # pacman -S texlab
 (LSP) textab: Inst. # scoop install texlab
+(LSP) Tinymist: Inst. # sudo pacman -S tinymist
+(LSP) Tinymist: Inst. # scoop install tinymist
 (LSP) yaml-language-server: Inst. # bun add -g yaml-language-server@latest
 (Media) mpv: Inst. # sudo pacman -S mpv
 (Media) mpv: Inst. # scoop install mpv
