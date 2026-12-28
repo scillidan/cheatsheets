@@ -36,11 +36,11 @@
 (Edit) sig: Inst. # scoop install sig
 (Git) chezmoi: Inst. # sudo pacman -S chezmoi
 (Git) chezmoi: Inst. # scoop install chezmoi
-(Git-Commit) Cocogitto: Inst. # scoop install cocogitto
+(Git-Commit) cz-git: Inst. # bun add -g czg@latest
 (Git-History) git-knife: Inst. # scoop install git-knife
 (Git-Multi) multi-gitter: Inst. # scoop install multi-gitter
-(Git-Multi) Worktrunk: Inst. # scoop install worktrunk
 (Git-Rebase) git absorb: Inst. # scoop install git-absorb
+(Git-Worktree) Worktrunk: Inst. # scoop install worktrunk
 (Image-Editor) Draw Pen: Inst. # scoop install drawpen
 (Image-Editor) draw.io: Inst. # scoop install draw.io
 (Image-Editor) LibreSprite: Inst. # scoop install libresprite

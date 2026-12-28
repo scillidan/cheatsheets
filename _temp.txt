@@ -15,7 +15,7 @@
 (Docker) Grype: Inst. # scoop install grype
 (Edit) mdq: Inst. # scoop install mdq
 (Edit) SAD!: Inst. # scoop install sad
-(Git-Commit) cz-git: Inst. # bun add -g czg
+(Git-Commit) Cocogitto: Inst. # scoop install cocogitto
 (Git-Forge) gitas: Inst. # scoop install gitas
 (Git-Forge) GitLab CLI: Inst. # scoop install glab
 (Git-Forge) glab-tui: Inst. # scoop install glab-tui
