@@ -37,9 +37,7 @@
 (Git) chezmoi: Inst. # sudo pacman -S chezmoi
 (Git) chezmoi: Inst. # scoop install chezmoi
 (Git-Commit) Cocogitto: Inst. # scoop install cocogitto
-(Git-History) git-igitt: Inst. # scoop install git-igitt
 (Git-History) git-knife: Inst. # scoop install git-knife
-(Git-Merge) easy-conflict(ec): Inst. # scoop install pile/easy-conflict
 (Git-Multi) multi-gitter: Inst. # scoop install multi-gitter
 (Git-Multi) Worktrunk: Inst. # scoop install worktrunk
 (Git-Rebase) git absorb: Inst. # scoop install git-absorb
