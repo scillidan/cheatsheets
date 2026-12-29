@@ -8,6 +8,16 @@
 (Code) agg: Inst. # scoop install agg
 (Code) autocast: Inst. # yay -S --noconfirm autocast
 (Code) autocast: Inst. # cargo install --force autocast
+(Code-Diff) Codiff: Inst. # scoop install codiff
+(Code-Diff) diffnav: Inst. # scoop install diffnav
+(Code-Diff) diffnav: Inst. # git diff | diffnav
+(Code-Diff) diffsitter: Inst. # scoop install diffsitter
+(Code-Diff) diffyml: Inst. # go install github.com/szhekpisov/diffyml@latest
+(Code-Diff) giff: Inst. # scoop install giff
+(Code-Diff) Riff: Inst. # scoop install riff
+(Code-Diff) tuicr: Inst. # scoop install tuicr
+(Code-Format) js-beautify: Inst. # sudo pacman -S js-beautify
+(Code-Format) js-beautify: Inst. # bun add -g js-beautify@latest
 (Data) DBeaver: Inst. # scoop install dbeaver
 (Data) fq: Inst. # scoop install fq
 (Data) fselect: Inst. # scoop install fselect
@@ -33,14 +43,6 @@
 (Dev-Web) Dufs: Inst. # scoop install dufs
 (Dev-Web) faviator: Inst. # bun add -g faviator@latest
 (Dev-Web) Favocon: Inst. # cargo isntall favocon
-(Diff) Codiff: Inst. # scoop install codiff
-(Diff) diffnav: Inst. # scoop install diffnav
-(Diff) diffnav: Inst. # git diff | diffnav
-(Diff) diffsitter: Inst. # scoop install diffsitter
-(Diff) diffyml: Inst. # go install github.com/szhekpisov/diffyml@latest
-(Diff) giff: Inst. # scoop install giff
-(Diff) Riff: Inst. # scoop install riff
-(Diff) tuicr: Inst. # scoop install tuicr
 (Docker) dtop: Inst. # cargo install --force dtop
 (Docker) layerx: Inst. # bin install github.com/deveshctl/layerx layerx.exe
 (Docker) lazytilt: Inst. # go install github.com/tdi/lazytilt@latest
@@ -78,8 +80,6 @@
 (Explor) Yazi: Ex. # ya pkg add ettom/openscad
 (Find) ugrep: Inst. # sudo pacman -S ugrep
 (Find) ugrep: Inst. # scoop install ugrep
-(Format) js-beautify: Inst. # sudo pacman -S js-beautify
-(Format) js-beautify: Inst. # bun add -g js-beautify@latest
 (Game) Igir: Inst. # bin install github.com/emmercm/igir igir.exe
 (Game) Hydra Launcher: Inst. # scoop install games/hydra
 (Game) Pegasus Frontend: Inst. # yay -S --noconfirm pegasus-frontend-git

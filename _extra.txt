@@ -28,7 +28,6 @@
 (Game) RetroArch: Inst. # sudo pacman -S retroarch
 (Game) RetroArch: Inst. # scoop install retroarch
 (Game) steamguard-cli: Inst. # scoop install steamguard-cli
-(Git) git filter-repo: Inst. # uv tool install --python 3.12 -U filter-repo
 (Git) GIT quick statistics: Inst. # sudo pacman -S git-quick-stats
 (Git) GIT quick statistics: Inst. # scoop install git-quick-stats
 (Image) AutoTrace: Inst. # sudo pacman -S autotrace

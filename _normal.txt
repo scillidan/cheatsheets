@@ -9,6 +9,51 @@
 (Browse) Thunderbird: Inst. # sudo pacman -S thunderbird thunderbird-i18n-zh-cn
 (Browse) Thunderbird: Inst. # scoop install thunderbird
 (Code) Sloc Cloc and Code (scc): Inst. # scoop install scc
+(Code-Diff) delta: Inst. # scoop install delta
+(Code-Diff) delta: Conf. # git config --global core.pager delta
+(Code-Diff) delta: Conf. # git config --global interactive.diffFilter 'delta --color-only'
+(Code-Diff) delta: Conf. # git config --global delta.navigate true
+(Code-Diff) delta: Conf. # git config --global merge.conflictStyle zdiff3
+(Code-Diff) hunk: Inst. # scoop install hunk
+(Code-Format) Config File Validator: Inst. # scoop install config-file-validator
+(Code-Format) Ruff: Inst. # sudo pacman -S ruff
+(Code-Format) Ruff: Inst. # scoop install ruff
+(Code-Format) shfmt: sudo pacman -S shfmt
+(Code-Format) shfmt: scoop install shfmt
+(Code-Format) Stylua: Inst. # sudo pacman -S stylua
+(Code-Format) Stylua: Inst. # scoop install stylua
+(Code-Format) Prettier: Inst. # sudo pacman -S prettier
+(Code-Format) Prettier: Inst. # bun add -g prettier@latest
+(Code-Format) tex-fmt: Inst. # yay -S --noconfirm tex-fmt-bin
+(Code-Format) tex-fmt: Inst. # scoop install tex-fmt
+(Code-Format) Texlab: Inst. # sudo pacman -S texlab
+(Code-Format) Texlab: Inst. # scoop install texlab
+(Code-Format) bibtex-tidy: Inst. # bun add -g bibtex-tidy@latest
+(Code-Format) yamlfmt: Inst. # yay -S --noconfirm yamlfmt-bin
+(Code-Format) yamlfmt: Inst. # scoop install yamlfmt
+(Code-Format) Taplo: Inst. # sudo pacman -S taplo
+(Code-Format) Taplo: Inst. # scoop install taplo
+(Code-Lint) actionlint: Inst. # scoop install actionlint
+(Code-Lint) ESLint: Inst. # bun add -g eslint@latest
+(Code-Lint) Stylelint: Inst. # bun add -g stylelint@latest
+(Code-Lint) LanguageTool: Inst. # scoop install languagetool-java
+(Code-Lint) selene: Inst. # scoop install selene
+(Code-Lint) ShellCheck: Inst. # scoop install shellcheck
+(Code-Lint) Vale: Inst. # scoop install vale
+(Code-Lint) Vale: Inst. # sudo pacman -S vale
+(Code-Lint) zizmor: Inst. # scoop install zizmor
+(Code-LSP) Bash Language Server: Inst. # bun add -g bash-language-server@latest
+(Code-LSP) Harper: Inst. # scoop install harper
+(Code-LSP) lua-language-server: Inst. # sudo pacman -S lua-language-server
+(Code-LSP) lua-language-server: Inst. # scoop install lua-language-server
+(Code-LSP) Marksman: Inst. # scoop install marksman
+(Code-LSP) Pyright: Inst. # sudo pacman -S pyright
+(Code-LSP) Pyright: Inst. # bun add -g pyright@latest
+(Code-LSP) textab: Inst. # pacman -S texlab
+(Code-LSP) textab: Inst. # scoop install texlab
+(Code-LSP) Tinymist: Inst. # sudo pacman -S tinymist
+(Code-LSP) Tinymist: Inst. # scoop install tinymist
+(Code-LSP) yaml-language-server: Inst. # bun add -g yaml-language-server@latest
 (Data) csvlens: Inst. # scoop install csvlens
 (Data) f(x): Inst. # scoop install fx
 (Data) jq: Inst. # scoop install jq
@@ -105,12 +150,6 @@
 (Document) Zeal: Inst. # sudo pacman -S zeal
 (Document) Zeal: Inst. # scoop install zeal
 (Dev-Web) serve: Inst. # bun add -g serve@latest
-(Diff) delta: Inst. # scoop install delta
-(Diff) delta: Conf. # git config --global core.pager delta
-(Diff) delta: Conf. # git config --global interactive.diffFilter 'delta --color-only'
-(Diff) delta: Conf. # git config --global delta.navigate true
-(Diff) delta: Conf. # git config --global merge.conflictStyle zdiff3
-(Diff) hunk: Inst. # scoop install hunk
 (Data) Tabiew: Inst. # scoop install tabiew
 (Data) Tennis: Inst. # scoop install tennis
 (Data) yq: Inst. # sudo pacman -S yq
@@ -171,23 +210,6 @@
 (Font) Sarasa Term SC Nerd: Inst. # scoop install fonts/Sarasa-Term-SC-Nerd
 (Font) Sarasa Mono SC: Inst. # scoop install fonts/Sarasa-Mono-SC
 (Font) Smiley Sans: Inst. # scoop install fonts/Smiley-Sans
-(Format) Ruff: Inst. # sudo pacman -S ruff
-(Format) Ruff: Inst. # scoop install ruff
-(Format) shfmt: sudo pacman -S shfmt
-(Format) shfmt: scoop install shfmt
-(Format) Stylua: Inst. # sudo pacman -S stylua
-(Format) Stylua: Inst. # scoop install stylua
-(Format) Prettier: Inst. # sudo pacman -S prettier
-(Format) Prettier: Inst. # bun add -g prettier@latest
-(Format) tex-fmt: Inst. # yay -S --noconfirm tex-fmt-bin
-(Format) tex-fmt: Inst. # scoop install tex-fmt
-(Format) Texlab: Inst. # sudo pacman -S texlab
-(Format) Texlab: Inst. # scoop install texlab
-(Format) bibtex-tidy: Inst. # bun add -g bibtex-tidy@latest
-(Format) yamlfmt: Inst. # yay -S --noconfirm yamlfmt-bin
-(Format) yamlfmt: Inst. # scoop install yamlfmt
-(Format) Taplo: Inst. # sudo pacman -S taplo
-(Format) Taplo: Inst. # scoop install taplo
 (Git) forgit: Inst. # scoop install forgit
 (Git) Git: Inst. # sudo pacman -S git
 (Git) Git: Inst. # scoop install git
@@ -214,6 +236,7 @@
 (Git-Forge) GitHub CLI: Conf. # gh auth login
 (Git-History) git-filter-repo: Inst. # scoop install git-filter-repo
 (Git-History) git-igitt: Inst. # scoop install git-igitt
+(Git-History) git-knife: Inst. # scoop install git-knife
 (Git-Merge) easy-conflict(ec): Inst. # scoop install pile/easy-conflict
 (Git-Merge) easy-conflict(ec): Conf. # git config --global merge.tool ec
 (Git-Merge) easy-conflict(ec): Conf. # git config --global mergetool.ec.cmd 'ec "$BASE" "$LOCAL" "$REMOTE" "$MERGED"'
@@ -222,6 +245,7 @@
 (Git-Multi) mgitstatus: Inst. # yay -S --noconfirm multi-git-status
 (Git-Multi) mgitstatus: Inst. # scoop install multi-git-status
 (Git-Multi) Repos: Inst. # scoop install pile/repos
+(Git-Rebase) git filter-repo: Inst. # uv tool install --python 3.12 -U filter-repo
 (Git-Rebase) Git Interactive Rebase Tool: Inst. # scoop install git-interactive-rebase-tool
 (Git-Security) gitleaks: Inst. # sudo pacman -S gitleaks
 (Git-Security) gitleaks: Inst. # scoop install gitleaks
@@ -229,15 +253,6 @@
 (Git-Security) git-crypt: Inst. # scoop install git-crypt
 (Github CLI) gh-notify: Inst. # scoop install scripts/gh-notify
 (Github CLI) gh-tidy: Inst. # scoop install scripts/gh-tidy
-(Lint) actionlint: Inst. # scoop install actionlint
-(Lint) ESLint: Inst. # bun add -g eslint@latest
-(Lint) Stylelint: Inst. # bun add -g stylelint@latest
-(Lint) LanguageTool: Inst. # scoop install languagetool-java
-(Lint) selene: Inst. # scoop install selene
-(Lint) ShellCheck: Inst. # scoop install shellcheck
-(Lint) Vale: Inst. # scoop install vale
-(Lint) Vale: Inst. # sudo pacman -S vale
-(Lint) zizmor: Inst. # scoop install zizmor
 (LLM) commandOK: Inst. # scoop install commandok
 (LLM) cxt: Inst. # scoop install pile/cxt
 (LLM) Skills: Inst. # bun add -g skills@latest
@@ -295,18 +310,6 @@
 (LLM-MCP) cq: Conf. # set CQ_LOCAL_DB_PATH=
 (LLM-MCP) cq: Conf. # cq install --target opencode
 (LLM-MCP) fff: Inst. # scoop install fff
-(LSP) Bash Language Server: Inst. # bun add -g bash-language-server@latest
-(LSP) Harper: Inst. # scoop install harper
-(LSP) lua-language-server: Inst. # sudo pacman -S lua-language-server
-(LSP) lua-language-server: Inst. # scoop install lua-language-server
-(LSP) Marksman: Inst. # scoop install marksman
-(LSP) Pyright: Inst. # sudo pacman -S pyright
-(LSP) Pyright: Inst. # bun add -g pyright@latest
-(LSP) textab: Inst. # pacman -S texlab
-(LSP) textab: Inst. # scoop install texlab
-(LSP) Tinymist: Inst. # sudo pacman -S tinymist
-(LSP) Tinymist: Inst. # scoop install tinymist
-(LSP) yaml-language-server: Inst. # bun add -g yaml-language-server@latest
 (Media) mpv: Inst. # sudo pacman -S mpv
 (Media) mpv: Inst. # scoop install mpv
 (PDF) MuPDF: Inst. # sudo pacman -S mupdf
