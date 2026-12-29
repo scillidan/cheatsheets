@@ -239,7 +239,7 @@
 (Git-History) git-knife: Inst. # scoop install git-knife
 (Git-Merge) easy-conflict(ec): Inst. # scoop install pile/easy-conflict
 (Git-Merge) easy-conflict(ec): Conf. # git config --global merge.tool ec
-(Git-Merge) easy-conflict(ec): Conf. # git config --global mergetool.ec.cmd 'ec "$BASE" "$LOCAL" "$REMOTE" "$MERGED"'
+(Git-Merge) easy-conflict(ec): Conf. # (bash) git config --global mergetool.ec.cmd 'ec "$BASE" "$LOCAL" "$REMOTE" "$MERGED"'
 (Git-Merge) easy-conflict(ec): Conf. # git config --global mergetool.ec.trustExitCode true
 (Git-Multi) gfold: Inst. # scoop install gfold
 (Git-Multi) mgitstatus: Inst. # yay -S --noconfirm multi-git-status
