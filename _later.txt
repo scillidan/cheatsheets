@@ -11,7 +11,6 @@
 (Code-Diff) dyff: Inst. # scoop install dyff
 (Code-Diff) JSON diff and patch: Inst. # scoop install jd
 (Code-Diff) sem: Inst. # scoop install sem
-(Code-Lint) rumdl: Inst. # scoop install rumdl
 (Data) Dasel: Inst. # scoop install dasel
 (Data) Harlequin: Inst. # uv tool install -U harlequin
 (Data) htmlq: Inst. # scoop install htmlq
