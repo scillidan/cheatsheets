@@ -254,11 +254,15 @@
 (Tool-Sync) syncthing: Inst. # scoop install syncthing
 (Tool-Sync) Unison: Inst. # scoop install unison
 (Tool-Sync) Unison: Conf. # subl %USERPROFILE%\.unison\<profile>.prf
-(Util-View) dawn: Inst. # scoop install pile/dawne
-(Util-View) hexyl: Inst. # scoop install hexyl
-(Util-View) mdterm: Inst. # scoop install pile/mdterm
 (Util) rip2: Inst. # scoop install rip
 (Util) Untree: Inst. # bin install github.com/codeinred/untree untree.exe
+(Util-Env) envlens: Inst. # scoop install envlens
+(Util-Env) envx: Inst. # scoop install pile/envx
+(Util-Env) lazyenv: Inst. # yay -S --noconfirm lazyenv-bin
+(Util-Env) lazyenv: Inst. # scoop install pile/lazyenv
+(Util-View) dawn: Inst. # scoop install dawn
+(Util-View) hexyl: Inst. # scoop install hexyl
+(Util-View) mdterm: Inst. # scoop install pile/mdterm
 (Video) glslViewer: Inst. # scoop install glslviewer
 (Video) GridPlayer: Inst. # yay -S --noconfirm gridplayer-appimage
 (Video) GridPlayer: Inst. # sudo pacman -S vlc

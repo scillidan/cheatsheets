@@ -384,8 +384,6 @@
 (Util) trashy: Inst. # cargo install --force -f trashy
 (Util) TrID: Inst. # scoop install trid
 (Util) which: Inst. # scoop install which
-(Util-Env) envlens: Inst. # scoop install envlens
-(Util-Env) envx: Inst. # scoop install pile/envx
 (Util-Env) direnv: Inst. # scoop install direnv
 (Util-Env) RefrEnv: Inst. # scoop install scripts/refrenv
 (Util-Find) ast-grep: Inst. # pacman -S ast-grep
@@ -399,7 +397,6 @@
 (Util-Log) tailspin: Inst. # scoop install tailspin
 (Util-Navigate) tere: Inst. # sudo pacman install tere
 (Util-Navigate) tere: Inst. # scoop install tere
-(Util-Navigate) warp-wd: Inst. # scoop install pile/warp-wd
 (Util-Navigate) zoxide: Inst. # sudo pacman -S zoxide
 (Util-Navigate) zoxide: Inst. # scoop install zoxide
 (Util-View) bat: Inst. # sudo pacman -S bat
@@ -417,7 +414,7 @@
 [Windows] .NET: Depend. # gsudo scoop install windowsdesktop-runtime-lts
 [Windows] Autoruns: Inst. # scoop install https://raw.githubusercontent.com/niheaven/scoop-sysinternals/refs/heads/main/bucket/autoruns.json
 [Windows] clink: Inst. # scoop install clink clink-completions
-[Windows] clink-clink-yaml-alias: Inst. # scoop install scripts/clink-yaml-alias
+[Windows] clink-yaml-alias: Inst. # scoop install scripts/clink-yaml-alias
 [Windows] clink-gizmos: Inst. # scoop install scripts/clink-gizmos
 [Windows] clink-wd: Inst. # scoop install scripts/clink-wd
 [Windows] clink-zellij-title: Inst. # scoop install scripts/clink-zellij-title
