@@ -46,7 +46,7 @@
 (Image-Editor) LibreSprite: Inst. # scoop install libresprite
 (Image-Editor) MagicaVoxel: Inst. # scoop install magicavoxel
 (Image-Editor) Saber: Inst. # scoop install saber
-(Lib) Bub: Inst. # scoop install nub
+(Lib) Nub: Inst. # scoop install nub
 (LLM) Codemark: Inst. # scoop install pile/codemark
 (LLM) Codemark: Conf. # codemark install-skill --agent agents --scope user
 (LLM) DeskDive: Inst. # scoop install deskdive
