@@ -99,7 +99,6 @@
 (Git) jjui: Inst. # scoop install jjui
 (Git) Mergiraf: Inst. # scoop install mergiraf
 (Git) pro: Inst. # scoop install pile/pro
-(Git) grut: Inst. # scoop install pile/grut
 (Git) Serie: Inst. # cargo install --force -f --locked serie
 (Git-Forge) Git Extensions: Inst. # scoop install gitextensions
 (Git-Forge) Git Extensions: Inst. # yay -S --noconfirm gitextensions

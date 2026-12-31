@@ -23,7 +23,6 @@
 (Data) sqlit: Inst. # uv tool install -U sqlit-tui
 (Data) sqlmux: Inst. # scoop install sqlmux
 (Data) TOON: Inst. # bun add -g @toon-format/cli@latest
-(Dev) mise-en-place: Inst. # scoop install mise
 (Dev) Watchman: Inst. # scoop install watchman
 (Dev-Editor) Tiled: Inst. # scoop install tiled
 (Dev-Web) Static Web Server: Inst. # scoop install static-web-server

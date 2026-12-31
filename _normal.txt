@@ -61,6 +61,7 @@
 (Data) jq: Inst. # scoop install jq
 (Dev) dum: Inst. # scoop install dum
 (Dev) editorconfig-checker: Inst. # scoop install editorconfig-checker
+(Dev) mise-en-place: Inst. # scoop install mise
 (Dev) just: Inst. # scoop install just
 (Dev) typst: Inst. # scoop install typst
 (Dev-API) Resterm: Inst. # scoop install resterm
